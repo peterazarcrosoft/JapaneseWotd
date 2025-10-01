@@ -1,0 +1,7004 @@
+{
+  "words": [
+    {
+      "anchor": "yoga",
+      "word": "ヨガ",
+      "reading": "よが",
+      "romaji": "yoga",
+      "english": "yoga"
+    },
+    {
+      "anchor": "pilates",
+      "word": "ピラテス",
+      "reading": "ぴらてす",
+      "romaji": "piratesu",
+      "english": "Pilates"
+    },
+    {
+      "anchor": "gym_ball",
+      "word": "ジムボール",
+      "reading": "じむぼーる",
+      "romaji": "jimubooru",
+      "english": "gym ball"
+    },
+    {
+      "anchor": "celery",
+      "word": "セロリ",
+      "reading": "せろり",
+      "romaji": "serori",
+      "english": "celery"
+    },
+    {
+      "anchor": "pants",
+      "word": "パンティー",
+      "reading": "ぱんてぃー",
+      "romaji": "panteii",
+      "english": "pants"
+    },
+    {
+      "anchor": "lift",
+      "word": "エレベーター",
+      "reading": "えれべーたー",
+      "romaji": "erebeetaa",
+      "english": "lift"
+    },
+    {
+      "anchor": "steering_wheel",
+      "word": "ハンドル",
+      "reading": "はんどる",
+      "romaji": "handoru",
+      "english": "steering wheel"
+    },
+    {
+      "anchor": "butterfly",
+      "word": "バタフライ",
+      "reading": "ばたふらい",
+      "romaji": "batafurai",
+      "english": "butterfly"
+    },
+    {
+      "anchor": "football_pitch",
+      "word": "スポーツ",
+      "reading": "すぽーつ",
+      "romaji": "supootsu",
+      "english": "football pitch"
+    },
+    {
+      "anchor": "t_shirt",
+      "word": "シャツ",
+      "reading": "しゃつ",
+      "romaji": "shatsu",
+      "english": "T-shirt"
+    },
+    {
+      "anchor": "crocodile",
+      "word": "ワニ",
+      "reading": "わに",
+      "romaji": "wani",
+      "english": "crocodile"
+    },
+    {
+      "anchor": "maple",
+      "word": "カエデ",
+      "reading": "かえで",
+      "romaji": "kaede",
+      "english": "maple"
+    },
+    {
+      "anchor": "blind",
+      "word": "ブラインド",
+      "reading": "ぶらいんど",
+      "romaji": "buraindo",
+      "english": "blind"
+    },
+    {
+      "anchor": "to_massage",
+      "word": "マッサージする",
+      "reading": "まっさーじする",
+      "romaji": "massaajisuru",
+      "english": "to massage"
+    },
+    {
+      "anchor": "napkin",
+      "word": "ナプキン",
+      "reading": "なぷきん",
+      "romaji": "napukin",
+      "english": "napkin"
+    },
+    {
+      "anchor": "musician",
+      "word": "ャン",
+      "reading": "ゃん",
+      "romaji": "yan",
+      "english": "musician"
+    },
+    {
+      "anchor": "ice_cream",
+      "word": "アイスクリーム",
+      "reading": "あいすくりーむ",
+      "romaji": "aisukuriimu",
+      "english": "ice cream"
+    },
+    {
+      "anchor": "clubhouse",
+      "word": "クラブハウス",
+      "reading": "くらぶはうす",
+      "romaji": "kurabuhausu",
+      "english": "clubhouse"
+    },
+    {
+      "anchor": "home_run",
+      "word": "ホームラン",
+      "reading": "ほーむらん",
+      "romaji": "hoomuran",
+      "english": "home run"
+    },
+    {
+      "anchor": "gorilla",
+      "word": "ゴリラ",
+      "reading": "ごりら",
+      "romaji": "gorira",
+      "english": "gorilla"
+    },
+    {
+      "anchor": "car_hire_rental",
+      "word": "レンタカー",
+      "reading": "れんたかー",
+      "romaji": "rentakaa",
+      "english": "car hire/rental"
+    },
+    {
+      "anchor": "double_room",
+      "word": "ダブルルーム",
+      "reading": "だぶるるーむ",
+      "romaji": "dabururuumu",
+      "english": "double room"
+    },
+    {
+      "anchor": "curtains",
+      "word": "カーテン",
+      "reading": "かーてん",
+      "romaji": "kaaten",
+      "english": "curtains"
+    },
+    {
+      "anchor": "badminton",
+      "word": "バドミントン",
+      "reading": "ばどみんとん",
+      "romaji": "badominton",
+      "english": "badminton"
+    },
+    {
+      "anchor": "game__set_and_match",
+      "word": "ゲームセットマッ",
+      "reading": "げーむせっとまっ",
+      "romaji": "geemusettoma",
+      "english": "game, set and match"
+    },
+    {
+      "anchor": "children",
+      "word": "か",
+      "reading": "か",
+      "romaji": "ka",
+      "english": "children?"
+    },
+    {
+      "anchor": "windscreen_wiper",
+      "word": "ワイパー",
+      "reading": "わいぱー",
+      "romaji": "waipaa",
+      "english": "windscreen wiper"
+    },
+    {
+      "anchor": "burger",
+      "word": "バーガー",
+      "reading": "ばーがー",
+      "romaji": "baagaa",
+      "english": "burger"
+    },
+    {
+      "anchor": "pet",
+      "word": "ペット",
+      "reading": "ぺっと",
+      "romaji": "petto",
+      "english": "pet"
+    },
+    {
+      "anchor": "i_m_from",
+      "word": "た",
+      "reading": "た",
+      "romaji": "ta",
+      "english": "I’m from..."
+    },
+    {
+      "anchor": "cosplay",
+      "word": "コスプレ",
+      "reading": "こすぷれ",
+      "romaji": "kosupure",
+      "english": "cosplay"
+    },
+    {
+      "anchor": "bluetooth__speaker",
+      "word": "ブルートゥーススピ",
+      "reading": "ぶるーとぅーすすぴ",
+      "romaji": "buruutouususupi",
+      "english": "Bluetooth® speaker"
+    },
+    {
+      "anchor": "mosque",
+      "word": "モスク",
+      "reading": "もすく",
+      "romaji": "mosuku",
+      "english": "mosque"
+    },
+    {
+      "anchor": "scales",
+      "word": "うろこ",
+      "reading": "うろこ",
+      "romaji": "uroko",
+      "english": "scales"
+    },
+    {
+      "anchor": "filing_cabinet",
+      "word": "ファイリングキャビ",
+      "reading": "ふぁいりんぐきゃび",
+      "romaji": "fuairingukyabi",
+      "english": "filing cabinet"
+    },
+    {
+      "anchor": "to_shoot",
+      "word": "シュートする",
+      "reading": "しゅーとする",
+      "romaji": "shuutosuru",
+      "english": "to shoot"
+    },
+    {
+      "anchor": "goalposts",
+      "word": "ゴールポスト",
+      "reading": "ごーるぽすと",
+      "romaji": "gooruposuto",
+      "english": "goalposts"
+    },
+    {
+      "anchor": "goodbye",
+      "word": "さようなら",
+      "reading": "さようなら",
+      "romaji": "sayounara",
+      "english": "Goodbye."
+    },
+    {
+      "anchor": "scoreboard",
+      "word": "スコアボード",
+      "reading": "すこあぼーど",
+      "romaji": "sukoaboodo",
+      "english": "scoreboard"
+    },
+    {
+      "anchor": "charger",
+      "word": "チャージャー",
+      "reading": "ちゃーじゃー",
+      "romaji": "chaajaa",
+      "english": "charger"
+    },
+    {
+      "anchor": "handbag",
+      "word": "ハンドバッグ",
+      "reading": "はんどばっぐ",
+      "romaji": "handobaggu",
+      "english": "handbag"
+    },
+    {
+      "anchor": "crab",
+      "word": "カニ",
+      "reading": "かに",
+      "romaji": "kani",
+      "english": "crab"
+    },
+    {
+      "anchor": "to_throw_a_party",
+      "word": "パーティーをする",
+      "reading": "ぱーてぃーをする",
+      "romaji": "paateiiosuru",
+      "english": "to throw a party"
+    },
+    {
+      "anchor": "horse_mackerel",
+      "word": "アジ",
+      "reading": "あじ",
+      "romaji": "aji",
+      "english": "horse mackerel"
+    },
+    {
+      "anchor": "classical",
+      "word": "クラシック",
+      "reading": "くらしっく",
+      "romaji": "kurashikku",
+      "english": "classical"
+    },
+    {
+      "anchor": "headrest",
+      "word": "ヘッドレスト",
+      "reading": "へっどれすと",
+      "romaji": "heddoresuto",
+      "english": "headrest"
+    },
+    {
+      "anchor": "drop_goal",
+      "word": "ドロップゴール",
+      "reading": "どろっぷごーる",
+      "romaji": "doroppugooru",
+      "english": "drop goal"
+    },
+    {
+      "anchor": "boxing",
+      "word": "ボクシング",
+      "reading": "ぼくしんぐ",
+      "romaji": "bokushingu",
+      "english": "boxing"
+    },
+    {
+      "anchor": "vocabulary",
+      "word": "バスケットボール",
+      "reading": "ばすけっとぼーる",
+      "romaji": "basukettobooru",
+      "english": "vocabulary"
+    },
+    {
+      "anchor": "pasta",
+      "word": "パスタ",
+      "reading": "ぱすた",
+      "romaji": "pasuta",
+      "english": "pasta"
+    },
+    {
+      "anchor": "cr_me_caramel",
+      "word": "プリン",
+      "reading": "ぷりん",
+      "romaji": "purin",
+      "english": "crème caramel"
+    },
+    {
+      "anchor": "to_snowboard",
+      "word": "スノーボードをする",
+      "reading": "すのーぼーどをする",
+      "romaji": "sunooboodoosuru",
+      "english": "to snowboard"
+    },
+    {
+      "anchor": "boyfriend",
+      "word": "ボーイフレンド",
+      "reading": "ぼーいふれんど",
+      "romaji": "booifurendo",
+      "english": "boyfriend"
+    },
+    {
+      "anchor": "cheddar",
+      "word": "チェダーチーズ",
+      "reading": "ちぇだーちーず",
+      "romaji": "chiedaachiizu",
+      "english": "cheddar"
+    },
+    {
+      "anchor": "mascara",
+      "word": "マスカラ",
+      "reading": "ますから",
+      "romaji": "masukara",
+      "english": "mascara"
+    },
+    {
+      "anchor": "marathon",
+      "word": "マラソン",
+      "reading": "まらそん",
+      "romaji": "marason",
+      "english": "marathon"
+    },
+    {
+      "anchor": "omelette",
+      "word": "オムレツ",
+      "reading": "おむれつ",
+      "romaji": "omuretsu",
+      "english": "omelette"
+    },
+    {
+      "anchor": "iguana",
+      "word": "イグアナ",
+      "reading": "いぐあな",
+      "romaji": "iguana",
+      "english": "iguana"
+    },
+    {
+      "anchor": "sticker",
+      "word": "シール",
+      "reading": "しーる",
+      "romaji": "shiiru",
+      "english": "sticker"
+    },
+    {
+      "anchor": "tunnel",
+      "word": "トンネル",
+      "reading": "とんねる",
+      "romaji": "tonneru",
+      "english": "tunnel"
+    },
+    {
+      "anchor": "rowing_machine",
+      "word": "ローイングマシーン",
+      "reading": "ろーいんぐましーん",
+      "romaji": "rooingumashiin",
+      "english": "rowing machine"
+    },
+    {
+      "anchor": "hard_soft_contact_lenses",
+      "word": "ズ",
+      "reading": "ず",
+      "romaji": "zu",
+      "english": "hard/soft contact lenses"
+    },
+    {
+      "anchor": "toothpicks",
+      "word": "つまようじ",
+      "reading": "つまようじ",
+      "romaji": "tsumayouji",
+      "english": "toothpicks"
+    },
+    {
+      "anchor": "to_get_a_puncture",
+      "word": "パンクする",
+      "reading": "ぱんくする",
+      "romaji": "pankusuru",
+      "english": "to get a puncture"
+    },
+    {
+      "anchor": "excited",
+      "word": "わくわくします",
+      "reading": "わくわくします",
+      "romaji": "wakuwakushimasu",
+      "english": "excited"
+    },
+    {
+      "anchor": "to_surf",
+      "word": "サーフィンをする",
+      "reading": "さーふぃんをする",
+      "romaji": "saafuinosuru",
+      "english": "to surf"
+    },
+    {
+      "anchor": "nectarine",
+      "word": "ネクタリン",
+      "reading": "ねくたりん",
+      "romaji": "nekutarin",
+      "english": "nectarine"
+    },
+    {
+      "anchor": "ink_cartridge",
+      "word": "インクカートリッジ",
+      "reading": "いんくかーとりっじ",
+      "romaji": "inkukaatorijji",
+      "english": "ink cartridge"
+    },
+    {
+      "anchor": "virtual_reality_headset",
+      "word": "ヘッドセット",
+      "reading": "へっどせっと",
+      "romaji": "heddosetto",
+      "english": "virtual reality headset"
+    },
+    {
+      "anchor": "sweatshirt",
+      "word": "トレーナー",
+      "reading": "とれーなー",
+      "romaji": "toreenaa",
+      "english": "sweatshirt"
+    },
+    {
+      "anchor": "golf_ball",
+      "word": "ゴルフボール",
+      "reading": "ごるふぼーる",
+      "romaji": "gorufubooru",
+      "english": "golf ball"
+    },
+    {
+      "anchor": "to_start_the_engine",
+      "word": "エンジンをかける",
+      "reading": "えんじんをかける",
+      "romaji": "enjinokakeru",
+      "english": "to start the engine"
+    },
+    {
+      "anchor": "amateur",
+      "word": "アマチュア",
+      "reading": "あまちゅあ",
+      "romaji": "amachua",
+      "english": "amateur"
+    },
+    {
+      "anchor": "accordion",
+      "word": "アコーディオン",
+      "reading": "あこーでぃおん",
+      "romaji": "akoodeion",
+      "english": "accordion"
+    },
+    {
+      "anchor": "baseball_bat",
+      "word": "バット",
+      "reading": "ばっと",
+      "romaji": "batto",
+      "english": "baseball bat"
+    },
+    {
+      "anchor": "fir",
+      "word": "モミ",
+      "reading": "もみ",
+      "romaji": "momi",
+      "english": "fir"
+    },
+    {
+      "anchor": "guidebook",
+      "word": "ガイドブック",
+      "reading": "がいどぶっく",
+      "romaji": "gaidobukku",
+      "english": "guidebook"
+    },
+    {
+      "anchor": "musical",
+      "word": "ミュージカル",
+      "reading": "みゅーじかる",
+      "romaji": "myuujikaru",
+      "english": "musical"
+    },
+    {
+      "anchor": "to_renovate",
+      "word": "る",
+      "reading": "る",
+      "romaji": "ru",
+      "english": "to renovate"
+    },
+    {
+      "anchor": "mouse",
+      "word": "ネズミ",
+      "reading": "ねずみ",
+      "romaji": "nezumi",
+      "english": "mouse"
+    },
+    {
+      "anchor": "razor",
+      "word": "かみそり",
+      "reading": "かみそり",
+      "romaji": "kamisori",
+      "english": "razor"
+    },
+    {
+      "anchor": "earphones",
+      "word": "イヤホン",
+      "reading": "いやほん",
+      "romaji": "iyahon",
+      "english": "earphones"
+    },
+    {
+      "anchor": "bread_rolls",
+      "word": "ロールパン",
+      "reading": "ろーるぱん",
+      "romaji": "roorupan",
+      "english": "bread rolls"
+    },
+    {
+      "anchor": "wool",
+      "word": "ウール",
+      "reading": "うーる",
+      "romaji": "uuru",
+      "english": "wool"
+    },
+    {
+      "anchor": "coaster",
+      "word": "コースター",
+      "reading": "こーすたー",
+      "romaji": "koosutaa",
+      "english": "coaster"
+    },
+    {
+      "anchor": "could_be_worse",
+      "word": "まずまずです",
+      "reading": "まずまずです",
+      "romaji": "mazumazudesu",
+      "english": "Could be worse."
+    },
+    {
+      "anchor": "to_play_golf",
+      "word": "ゴルフをする",
+      "reading": "ごるふをする",
+      "romaji": "gorufuosuru",
+      "english": "to play golf"
+    },
+    {
+      "anchor": "scan",
+      "word": "スキャン",
+      "reading": "すきゃん",
+      "romaji": "sukyan",
+      "english": "scan"
+    },
+    {
+      "anchor": "wine",
+      "word": "ワイン",
+      "reading": "わいん",
+      "romaji": "wain",
+      "english": "wine"
+    },
+    {
+      "anchor": "taekwondo",
+      "word": "テコンドー",
+      "reading": "てこんどー",
+      "romaji": "tekondoo",
+      "english": "taekwondo"
+    },
+    {
+      "anchor": "rabbit",
+      "word": "ウサギ",
+      "reading": "うさぎ",
+      "romaji": "usagi",
+      "english": "rabbit"
+    },
+    {
+      "anchor": "rugby_ball",
+      "word": "ラグビーボール",
+      "reading": "らぐびーぼーる",
+      "romaji": "ragubiibooru",
+      "english": "rugby ball"
+    },
+    {
+      "anchor": "suitcase",
+      "word": "スーツケース",
+      "reading": "すーつけーす",
+      "romaji": "suutsukeesu",
+      "english": "suitcase"
+    },
+    {
+      "anchor": "melon",
+      "word": "メロン",
+      "reading": "めろん",
+      "romaji": "meron",
+      "english": "melon"
+    },
+    {
+      "anchor": "beer",
+      "word": "ビール",
+      "reading": "びーる",
+      "romaji": "biiru",
+      "english": "beer"
+    },
+    {
+      "anchor": "to_shop_online",
+      "word": "をする",
+      "reading": "をする",
+      "romaji": "osuru",
+      "english": "to shop online"
+    },
+    {
+      "anchor": "fruit_parfait",
+      "word": "フルーツパフェ",
+      "reading": "ふるーつぱふぇ",
+      "romaji": "furuutsupafue",
+      "english": "fruit parfait"
+    },
+    {
+      "anchor": "gratin",
+      "word": "グラタン",
+      "reading": "ぐらたん",
+      "romaji": "guratan",
+      "english": "gratin"
+    },
+    {
+      "anchor": "towel",
+      "word": "タオル",
+      "reading": "たおる",
+      "romaji": "taoru",
+      "english": "towel"
+    },
+    {
+      "anchor": "pencil_case",
+      "word": "ペンケース",
+      "reading": "ぺんけーす",
+      "romaji": "penkeesu",
+      "english": "pencil case"
+    },
+    {
+      "anchor": "finch",
+      "word": "フィンチ",
+      "reading": "ふぃんち",
+      "romaji": "fuinchi",
+      "english": "finch"
+    },
+    {
+      "anchor": "ok",
+      "word": "はい",
+      "reading": "はい",
+      "romaji": "hai",
+      "english": "OK!"
+    },
+    {
+      "anchor": "goat",
+      "word": "ヤギ",
+      "reading": "やぎ",
+      "romaji": "yagi",
+      "english": "goat"
+    },
+    {
+      "anchor": "screwdriver",
+      "word": "ドライバー",
+      "reading": "どらいばー",
+      "romaji": "doraibaa",
+      "english": "screwdriver"
+    },
+    {
+      "anchor": "office_block",
+      "word": "オフィスビル",
+      "reading": "おふぃすびる",
+      "romaji": "ofuisubiru",
+      "english": "office block"
+    },
+    {
+      "anchor": "spreadsheet",
+      "word": "スプレッドシート",
+      "reading": "すぷれっどしーと",
+      "romaji": "supureddoshiito",
+      "english": "spreadsheet"
+    },
+    {
+      "anchor": "shuttle_bus",
+      "word": "シャトルバス",
+      "reading": "しゃとるばす",
+      "romaji": "shatorubasu",
+      "english": "shuttle bus"
+    },
+    {
+      "anchor": "penalty_kick",
+      "word": "ペナルティーキック",
+      "reading": "ぺなるてぃーきっく",
+      "romaji": "penaruteiikikku",
+      "english": "penalty kick"
+    },
+    {
+      "anchor": "mittens",
+      "word": "ミトン",
+      "reading": "みとん",
+      "romaji": "miton",
+      "english": "mittens"
+    },
+    {
+      "anchor": "to_play_football",
+      "word": "サッカーをする",
+      "reading": "さっかーをする",
+      "romaji": "sakkaaosuru",
+      "english": "to play football"
+    },
+    {
+      "anchor": "round_fan",
+      "word": "うちわ",
+      "reading": "うちわ",
+      "romaji": "uchiwa",
+      "english": "round fan"
+    },
+    {
+      "anchor": "fox",
+      "word": "キツネ",
+      "reading": "きつね",
+      "romaji": "kitsune",
+      "english": "fox"
+    },
+    {
+      "anchor": "pass",
+      "word": "パス",
+      "reading": "ぱす",
+      "romaji": "pasu",
+      "english": "pass"
+    },
+    {
+      "anchor": "to_kick",
+      "word": "ける",
+      "reading": "ける",
+      "romaji": "keru",
+      "english": "to kick"
+    },
+    {
+      "anchor": "jam",
+      "word": "ジャム",
+      "reading": "じゃむ",
+      "romaji": "jamu",
+      "english": "jam"
+    },
+    {
+      "anchor": "newt",
+      "word": "イモリ",
+      "reading": "いもり",
+      "romaji": "imori",
+      "english": "newt"
+    },
+    {
+      "anchor": "gardening",
+      "word": "ガーデニング",
+      "reading": "がーでにんぐ",
+      "romaji": "gaadeningu",
+      "english": "gardening"
+    },
+    {
+      "anchor": "set_menu",
+      "word": "セット",
+      "reading": "せっと",
+      "romaji": "setto",
+      "english": "set menu"
+    },
+    {
+      "anchor": "golfer",
+      "word": "ゴルファー",
+      "reading": "ごるふぁー",
+      "romaji": "gorufuaa",
+      "english": "golfer"
+    },
+    {
+      "anchor": "trumpet",
+      "word": "トランペット",
+      "reading": "とらんぺっと",
+      "romaji": "toranpetto",
+      "english": "trumpet"
+    },
+    {
+      "anchor": "sake_cup",
+      "word": "おちょこ",
+      "reading": "おちょこ",
+      "romaji": "ochoko",
+      "english": "sake cup"
+    },
+    {
+      "anchor": "chocolates",
+      "word": "チョコレート",
+      "reading": "ちょこれーと",
+      "romaji": "chokoreeto",
+      "english": "chocolates"
+    },
+    {
+      "anchor": "social_media",
+      "word": "ソーシャルメディア",
+      "reading": "そーしゃるめでぃあ",
+      "romaji": "soosharumedeia",
+      "english": "social media"
+    },
+    {
+      "anchor": "number_plate",
+      "word": "ナンバープレート",
+      "reading": "なんばーぷれーと",
+      "romaji": "nanbaapureeto",
+      "english": "number plate"
+    },
+    {
+      "anchor": "computer",
+      "word": "コンピュータ",
+      "reading": "こんぴゅーた",
+      "romaji": "konpyuuta",
+      "english": "computer"
+    },
+    {
+      "anchor": "peas",
+      "word": "グリーンピース",
+      "reading": "ぐりーんぴーす",
+      "romaji": "guriinpiisu",
+      "english": "peas"
+    },
+    {
+      "anchor": "casual",
+      "word": "カジュアルな",
+      "reading": "かじゅあるな",
+      "romaji": "kajuaruna",
+      "english": "casual"
+    },
+    {
+      "anchor": "kickstand",
+      "word": "キックスタンド",
+      "reading": "きっくすたんど",
+      "romaji": "kikkusutando",
+      "english": "kickstand"
+    },
+    {
+      "anchor": "octopus_dumplings",
+      "word": "たこやき",
+      "reading": "たこやき",
+      "romaji": "takoyaki",
+      "english": "octopus dumplings"
+    },
+    {
+      "anchor": "chiropractor",
+      "word": "カイロプラクター",
+      "reading": "かいろぷらくたー",
+      "romaji": "kairopurakutaa",
+      "english": "chiropractor"
+    },
+    {
+      "anchor": "nuts",
+      "word": "ナッツ",
+      "reading": "なっつ",
+      "romaji": "nattsu",
+      "english": "nuts"
+    },
+    {
+      "anchor": "screen",
+      "word": "モニター",
+      "reading": "もにたー",
+      "romaji": "monitaa",
+      "english": "screen"
+    },
+    {
+      "anchor": "surprised",
+      "word": "びっくりしました",
+      "reading": "びっくりしました",
+      "romaji": "bikkurishimashita",
+      "english": "surprised"
+    },
+    {
+      "anchor": "video_game",
+      "word": "ビデオゲーム",
+      "reading": "びでおげーむ",
+      "romaji": "bideogeemu",
+      "english": "video game"
+    },
+    {
+      "anchor": "football",
+      "word": "サッカーボール",
+      "reading": "さっかーぼーる",
+      "romaji": "sakkaabooru",
+      "english": "football"
+    },
+    {
+      "anchor": "bra",
+      "word": "ブラ",
+      "reading": "ぶら",
+      "romaji": "bura",
+      "english": "bra"
+    },
+    {
+      "anchor": "mango",
+      "word": "マンゴ",
+      "reading": "まんご",
+      "romaji": "mango",
+      "english": "mango"
+    },
+    {
+      "anchor": "satsuma",
+      "word": "みかん",
+      "reading": "みかん",
+      "romaji": "mikan",
+      "english": "satsuma"
+    },
+    {
+      "anchor": "jump_leads",
+      "word": "ブースターケーブル",
+      "reading": "ぶーすたーけーぶる",
+      "romaji": "buusutaakeeburu",
+      "english": "jump leads"
+    },
+    {
+      "anchor": "treadmill",
+      "word": "ランニングマシーン",
+      "reading": "らんにんぐましーん",
+      "romaji": "ranningumashiin",
+      "english": "treadmill"
+    },
+    {
+      "anchor": "rhinoceros",
+      "word": "サイ",
+      "reading": "さい",
+      "romaji": "sai",
+      "english": "rhinoceros"
+    },
+    {
+      "anchor": "clair",
+      "word": "エクレア",
+      "reading": "えくれあ",
+      "romaji": "ekurea",
+      "english": "éclair"
+    },
+    {
+      "anchor": "compass",
+      "word": "コンパス",
+      "reading": "こんぱす",
+      "romaji": "konpasu",
+      "english": "compass"
+    },
+    {
+      "anchor": "sardine",
+      "word": "イワシ",
+      "reading": "いわし",
+      "romaji": "iwashi",
+      "english": "sardine"
+    },
+    {
+      "anchor": "chips",
+      "word": "フライドポテト",
+      "reading": "ふらいどぽてと",
+      "romaji": "furaidopoteto",
+      "english": "chips"
+    },
+    {
+      "anchor": "dandelion",
+      "word": "タンポポ",
+      "reading": "たんぽぽ",
+      "romaji": "tanpopo",
+      "english": "dandelion"
+    },
+    {
+      "anchor": "snow_chains",
+      "word": "タイヤチェーン",
+      "reading": "たいやちぇーん",
+      "romaji": "taiyachieen",
+      "english": "snow chains"
+    },
+    {
+      "anchor": "blueberry",
+      "word": "ブルーベリー",
+      "reading": "ぶるーべりー",
+      "romaji": "buruuberii",
+      "english": "blueberry"
+    },
+    {
+      "anchor": "yellowtail",
+      "word": "ブリ",
+      "reading": "ぶり",
+      "romaji": "buri",
+      "english": "yellowtail"
+    },
+    {
+      "anchor": "beer_mug",
+      "word": "ジョッキ",
+      "reading": "じょっき",
+      "romaji": "jokki",
+      "english": "beer mug"
+    },
+    {
+      "anchor": "iris",
+      "word": "アヤメ",
+      "reading": "あやめ",
+      "romaji": "ayame",
+      "english": "iris"
+    },
+    {
+      "anchor": "cake",
+      "word": "ケーキ",
+      "reading": "けーき",
+      "romaji": "keeki",
+      "english": "cake"
+    },
+    {
+      "anchor": "poker",
+      "word": "ポーカー",
+      "reading": "ぽーかー",
+      "romaji": "pookaa",
+      "english": "poker"
+    },
+    {
+      "anchor": "pilot",
+      "word": "パイロット",
+      "reading": "ぱいろっと",
+      "romaji": "pairotto",
+      "english": "pilot"
+    },
+    {
+      "anchor": "whiteboard",
+      "word": "ホワイトボード",
+      "reading": "ほわいとぼーど",
+      "romaji": "howaitoboodo",
+      "english": "whiteboard"
+    },
+    {
+      "anchor": "tiger",
+      "word": "トラ",
+      "reading": "とら",
+      "romaji": "tora",
+      "english": "tiger"
+    },
+    {
+      "anchor": "squid",
+      "word": "イカ",
+      "reading": "いか",
+      "romaji": "ika",
+      "english": "squid"
+    },
+    {
+      "anchor": "ribs",
+      "word": "スペアリブ",
+      "reading": "すぺありぶ",
+      "romaji": "supearibu",
+      "english": "ribs"
+    },
+    {
+      "anchor": "saxophone",
+      "word": "サクソフォン",
+      "reading": "さくそふぉん",
+      "romaji": "sakusofuon",
+      "english": "saxophone"
+    },
+    {
+      "anchor": "cockpit",
+      "word": "コックピット",
+      "reading": "こっくぴっと",
+      "romaji": "kokkupitto",
+      "english": "cockpit"
+    },
+    {
+      "anchor": "decathlon",
+      "word": "デカスロン",
+      "reading": "でかすろん",
+      "romaji": "dekasuron",
+      "english": "decathlon"
+    },
+    {
+      "anchor": "curry_bun",
+      "word": "カレーパン",
+      "reading": "かれーぱん",
+      "romaji": "kareepan",
+      "english": "curry bun"
+    },
+    {
+      "anchor": "pen",
+      "word": "ペン",
+      "reading": "ぺん",
+      "romaji": "pen",
+      "english": "pen"
+    },
+    {
+      "anchor": "image__indexed_0_devicecmyk___width__16",
+      "word": "しっぽ",
+      "reading": "しっぽ",
+      "romaji": "shippo",
+      "english": "<image: Indexed(0,DeviceCMYK), width: 162, height: 101, bpc: 8>"
+    },
+    {
+      "anchor": "spices",
+      "word": "スパイス",
+      "reading": "すぱいす",
+      "romaji": "supaisu",
+      "english": "spices"
+    },
+    {
+      "anchor": "coat",
+      "word": "コート",
+      "reading": "こーと",
+      "romaji": "kooto",
+      "english": "coat"
+    },
+    {
+      "anchor": "battery",
+      "word": "バッテリー",
+      "reading": "ばってりー",
+      "romaji": "batterii",
+      "english": "battery"
+    },
+    {
+      "anchor": "grape",
+      "word": "ブドウ",
+      "reading": "ぶどう",
+      "romaji": "budou",
+      "english": "grape"
+    },
+    {
+      "anchor": "kettle_bell",
+      "word": "ケトルベル",
+      "reading": "けとるべる",
+      "romaji": "ketoruberu",
+      "english": "kettle bell"
+    },
+    {
+      "anchor": "windscreen",
+      "word": "フロントガラス",
+      "reading": "ふろんとがらす",
+      "romaji": "furontogarasu",
+      "english": "windscreen"
+    },
+    {
+      "anchor": "socket",
+      "word": "コンセント",
+      "reading": "こんせんと",
+      "romaji": "konsento",
+      "english": "socket"
+    },
+    {
+      "anchor": "hot_dog",
+      "word": "ホットドッグ",
+      "reading": "ほっとどっぐ",
+      "romaji": "hottodoggu",
+      "english": "hot dog"
+    },
+    {
+      "anchor": "kayak",
+      "word": "カヤック",
+      "reading": "かやっく",
+      "romaji": "kayakku",
+      "english": "kayak"
+    },
+    {
+      "anchor": "salad",
+      "word": "サラダ",
+      "reading": "さらだ",
+      "romaji": "sarada",
+      "english": "salad"
+    },
+    {
+      "anchor": "instant_coffee",
+      "word": "インスタントコーヒ",
+      "reading": "いんすたんとこーひ",
+      "romaji": "insutantokoohi",
+      "english": "instant coffee"
+    },
+    {
+      "anchor": "brush",
+      "word": "ブラシ",
+      "reading": "ぶらし",
+      "romaji": "burashi",
+      "english": "brush"
+    },
+    {
+      "anchor": "tempura",
+      "word": "てんぷら",
+      "reading": "てんぷら",
+      "romaji": "tenpura",
+      "english": "tempura"
+    },
+    {
+      "anchor": "lark",
+      "word": "ヒバリ",
+      "reading": "ひばり",
+      "romaji": "hibari",
+      "english": "lark"
+    },
+    {
+      "anchor": "concert",
+      "word": "コンサート",
+      "reading": "こんさーと",
+      "romaji": "konsaato",
+      "english": "concert"
+    },
+    {
+      "anchor": "japanese_pampas_grass",
+      "word": "ススキ",
+      "reading": "すすき",
+      "romaji": "susuki",
+      "english": "Japanese pampas grass"
+    },
+    {
+      "anchor": "massage",
+      "word": "マッサージ",
+      "reading": "まっさーじ",
+      "romaji": "massaaji",
+      "english": "massage"
+    },
+    {
+      "anchor": "watermelon",
+      "word": "スイカ",
+      "reading": "すいか",
+      "romaji": "suika",
+      "english": "watermelon"
+    },
+    {
+      "anchor": "kitchen_roll",
+      "word": "ペーパータオル",
+      "reading": "ぺーぱーたおる",
+      "romaji": "peepaataoru",
+      "english": "kitchen roll"
+    },
+    {
+      "anchor": "high_heels",
+      "word": "ハイヒール",
+      "reading": "はいひーる",
+      "romaji": "haihiiru",
+      "english": "high heels"
+    },
+    {
+      "anchor": "drum_kit",
+      "word": "ドラム",
+      "reading": "どらむ",
+      "romaji": "doramu",
+      "english": "drum kit"
+    },
+    {
+      "anchor": "to_skate",
+      "word": "スケートをする",
+      "reading": "すけーとをする",
+      "romaji": "sukeetoosuru",
+      "english": "to skate"
+    },
+    {
+      "anchor": "ski_lift",
+      "word": "スキーリフト",
+      "reading": "すきーりふと",
+      "romaji": "sukiirifuto",
+      "english": "ski lift"
+    },
+    {
+      "anchor": "cottage_cheese",
+      "word": "カテージチーズ",
+      "reading": "かてーじちーず",
+      "romaji": "kateejichiizu",
+      "english": "cottage cheese"
+    },
+    {
+      "anchor": "alligator",
+      "word": "ワニ",
+      "reading": "わに",
+      "romaji": "wani",
+      "english": "alligator"
+    },
+    {
+      "anchor": "bread",
+      "word": "パン",
+      "reading": "ぱん",
+      "romaji": "pan",
+      "english": "bread"
+    },
+    {
+      "anchor": "showers",
+      "word": "シャワー",
+      "reading": "しゃわー",
+      "romaji": "shawaa",
+      "english": "showers"
+    },
+    {
+      "anchor": "woodpecker",
+      "word": "キツツキ",
+      "reading": "きつつき",
+      "romaji": "kitsutsuki",
+      "english": "woodpecker"
+    },
+    {
+      "anchor": "to_watch_tv",
+      "word": "テレビをみる",
+      "reading": "てれびをみる",
+      "romaji": "terebiomiru",
+      "english": "to watch TV"
+    },
+    {
+      "anchor": "when_is_your_birthday",
+      "word": "か",
+      "reading": "か",
+      "romaji": "ka",
+      "english": "When is your birthday?"
+    },
+    {
+      "anchor": "it_s_misty",
+      "word": "かすんでいます",
+      "reading": "かすんでいます",
+      "romaji": "kasundeimasu",
+      "english": "It’s misty."
+    },
+    {
+      "anchor": "dragonfly",
+      "word": "トンボ",
+      "reading": "とんぼ",
+      "romaji": "tonbo",
+      "english": "dragonfly"
+    },
+    {
+      "anchor": "show",
+      "word": "ショー",
+      "reading": "しょー",
+      "romaji": "shoo",
+      "english": "show"
+    },
+    {
+      "anchor": "peephole",
+      "word": "ドアスコープ",
+      "reading": "どあすこーぷ",
+      "romaji": "doasukoopu",
+      "english": "peephole"
+    },
+    {
+      "anchor": "daffodil",
+      "word": "ラッパズイセン",
+      "reading": "らっぱずいせん",
+      "romaji": "rappazuisen",
+      "english": "daffodil"
+    },
+    {
+      "anchor": "usb_stick",
+      "word": "メモリ",
+      "reading": "めもり",
+      "romaji": "memori",
+      "english": "USB stick"
+    },
+    {
+      "anchor": "pedal_bin",
+      "word": "ペダルビン",
+      "reading": "ぺだるびん",
+      "romaji": "pedarubin",
+      "english": "pedal bin"
+    },
+    {
+      "anchor": "christmas_day",
+      "word": "クリスマス",
+      "reading": "くりすます",
+      "romaji": "kurisumasu",
+      "english": "Christmas Day"
+    },
+    {
+      "anchor": "navel_orange",
+      "word": "ネーブル",
+      "reading": "ねーぶる",
+      "romaji": "neeburu",
+      "english": "navel orange"
+    },
+    {
+      "anchor": "cauliflower",
+      "word": "カリフラワー",
+      "reading": "かりふらわー",
+      "romaji": "karifurawaa",
+      "english": "cauliflower"
+    },
+    {
+      "anchor": "email_address",
+      "word": "メールアドレス",
+      "reading": "めーるあどれす",
+      "romaji": "meeruadoresu",
+      "english": "email address"
+    },
+    {
+      "anchor": "walking_boots",
+      "word": "ズ",
+      "reading": "ず",
+      "romaji": "zu",
+      "english": "walking boots"
+    },
+    {
+      "anchor": "offside",
+      "word": "オフサイド",
+      "reading": "おふさいど",
+      "romaji": "ofusaido",
+      "english": "offside"
+    },
+    {
+      "anchor": "foul",
+      "word": "ファウル",
+      "reading": "ふぁうる",
+      "romaji": "fuauru",
+      "english": "foul"
+    },
+    {
+      "anchor": "railcard",
+      "word": "レールカード",
+      "reading": "れーるかーど",
+      "romaji": "reerukaado",
+      "english": "railcard"
+    },
+    {
+      "anchor": "album",
+      "word": "アルバム",
+      "reading": "あるばむ",
+      "romaji": "arubamu",
+      "english": "album"
+    },
+    {
+      "anchor": "you",
+      "word": "は",
+      "reading": "は",
+      "romaji": "ha",
+      "english": "you?"
+    },
+    {
+      "anchor": "basketball_court",
+      "word": "コート",
+      "reading": "こーと",
+      "romaji": "kooto",
+      "english": "basketball court"
+    },
+    {
+      "anchor": "rainbow_trout",
+      "word": "ニジマス",
+      "reading": "にじます",
+      "romaji": "nijimasu",
+      "english": "rainbow trout"
+    },
+    {
+      "anchor": "trolley",
+      "word": "ショッピングカート",
+      "reading": "しょっぴんぐかーと",
+      "romaji": "shoppingukaato",
+      "english": "trolley"
+    },
+    {
+      "anchor": "to_play_rugby",
+      "word": "ラグビーをする",
+      "reading": "らぐびーをする",
+      "romaji": "ragubiiosuru",
+      "english": "to play rugby"
+    },
+    {
+      "anchor": "headlight",
+      "word": "ヘッドライト",
+      "reading": "へっどらいと",
+      "romaji": "heddoraito",
+      "english": "headlight"
+    },
+    {
+      "anchor": "wine_glass",
+      "word": "ワイングラス",
+      "reading": "わいんぐらす",
+      "romaji": "waingurasu",
+      "english": "wine glass"
+    },
+    {
+      "anchor": "when_is_it",
+      "word": "いつですか",
+      "reading": "いつですか",
+      "romaji": "itsudesuka",
+      "english": "When is it?"
+    },
+    {
+      "anchor": "online_game",
+      "word": "オンラインゲーム",
+      "reading": "おんらいんげーむ",
+      "romaji": "onraingeemu",
+      "english": "online game"
+    },
+    {
+      "anchor": "with_dipping_sauce",
+      "word": "しゃぶしゃぶ",
+      "reading": "しゃぶしゃぶ",
+      "romaji": "shabushabu",
+      "english": "with dipping sauce"
+    },
+    {
+      "anchor": "tyre",
+      "word": "タイヤ",
+      "reading": "たいや",
+      "romaji": "taiya",
+      "english": "tyre"
+    },
+    {
+      "anchor": "oven",
+      "word": "オーブン",
+      "reading": "おーぶん",
+      "romaji": "oobun",
+      "english": "oven"
+    },
+    {
+      "anchor": "cicada",
+      "word": "セミ",
+      "reading": "せみ",
+      "romaji": "semi",
+      "english": "cicada"
+    },
+    {
+      "anchor": "tennis_racket",
+      "word": "テニスラケット",
+      "reading": "てにすらけっと",
+      "romaji": "tenisuraketto",
+      "english": "tennis racket"
+    },
+    {
+      "anchor": "size",
+      "word": "サイズ",
+      "reading": "さいず",
+      "romaji": "saizu",
+      "english": "size"
+    },
+    {
+      "anchor": "jaw",
+      "word": "あご",
+      "reading": "あご",
+      "romaji": "ago",
+      "english": "jaw"
+    },
+    {
+      "anchor": "brand",
+      "word": "ブランド",
+      "reading": "ぶらんど",
+      "romaji": "burando",
+      "english": "brand"
+    },
+    {
+      "anchor": "directions",
+      "word": "える",
+      "reading": "える",
+      "romaji": "eru",
+      "english": "directions"
+    },
+    {
+      "anchor": "suit",
+      "word": "スーツ",
+      "reading": "すーつ",
+      "romaji": "suutsu",
+      "english": "suit"
+    },
+    {
+      "anchor": "bike_hire",
+      "word": "レンタサイクル",
+      "reading": "れんたさいくる",
+      "romaji": "rentasaikuru",
+      "english": "bike hire"
+    },
+    {
+      "anchor": "league",
+      "word": "リーグ",
+      "reading": "りーぐ",
+      "romaji": "riigu",
+      "english": "league"
+    },
+    {
+      "anchor": "paddle",
+      "word": "パドル",
+      "reading": "ぱどる",
+      "romaji": "padoru",
+      "english": "paddle"
+    },
+    {
+      "anchor": "bat",
+      "word": "コウモリ",
+      "reading": "こうもり",
+      "romaji": "koumori",
+      "english": "bat"
+    },
+    {
+      "anchor": "snorkelling",
+      "word": "シュノーケリング",
+      "reading": "しゅのーけりんぐ",
+      "romaji": "shunookeringu",
+      "english": "snorkelling"
+    },
+    {
+      "anchor": "sat_nav",
+      "word": "カーナビ",
+      "reading": "かーなび",
+      "romaji": "kaanabi",
+      "english": "sat nav"
+    },
+    {
+      "anchor": "herring",
+      "word": "ニシン",
+      "reading": "にしん",
+      "romaji": "nishin",
+      "english": "herring"
+    },
+    {
+      "anchor": "contactless",
+      "word": "コンタクトレス",
+      "reading": "こんたくとれす",
+      "romaji": "kontakutoresu",
+      "english": "contactless"
+    },
+    {
+      "anchor": "to_sketch",
+      "word": "スケッチする",
+      "reading": "すけっちする",
+      "romaji": "sukecchisuru",
+      "english": "to sketch"
+    },
+    {
+      "anchor": "i_m_sorry",
+      "word": "すみません",
+      "reading": "すみません",
+      "romaji": "sumimasen",
+      "english": "I’m sorry."
+    },
+    {
+      "anchor": "whale",
+      "word": "クジラ",
+      "reading": "くじら",
+      "romaji": "kujira",
+      "english": "whale"
+    },
+    {
+      "anchor": "to_relax",
+      "word": "くつろぐ",
+      "reading": "くつろぐ",
+      "romaji": "kutsurogu",
+      "english": "to relax"
+    },
+    {
+      "anchor": "yellow_red_card",
+      "word": "ド",
+      "reading": "ど",
+      "romaji": "do",
+      "english": "yellow/red card"
+    },
+    {
+      "anchor": "raccoon_dog",
+      "word": "タヌキ",
+      "reading": "たぬき",
+      "romaji": "tanuki",
+      "english": "raccoon dog"
+    },
+    {
+      "anchor": "golf_course",
+      "word": "ゴルフコース",
+      "reading": "ごるふこーす",
+      "romaji": "gorufukoosu",
+      "english": "golf course"
+    },
+    {
+      "anchor": "short_term_let",
+      "word": "ョン",
+      "reading": "ょん",
+      "romaji": "yon",
+      "english": "short-term let"
+    },
+    {
+      "anchor": "abalone",
+      "word": "アワビ",
+      "reading": "あわび",
+      "romaji": "awabi",
+      "english": "abalone"
+    },
+    {
+      "anchor": "app",
+      "word": "アプリ",
+      "reading": "あぷり",
+      "romaji": "apuri",
+      "english": "app"
+    },
+    {
+      "anchor": "i_m_warm",
+      "word": "あたたかいです",
+      "reading": "あたたかいです",
+      "romaji": "atatakaidesu",
+      "english": "I’m warm."
+    },
+    {
+      "anchor": "electric_guitar",
+      "word": "エレキギター",
+      "reading": "えれきぎたー",
+      "romaji": "erekigitaa",
+      "english": "electric guitar"
+    },
+    {
+      "anchor": "boots",
+      "word": "ブーツ",
+      "reading": "ぶーつ",
+      "romaji": "buutsu",
+      "english": "boots"
+    },
+    {
+      "anchor": "penguin",
+      "word": "ペンギン",
+      "reading": "ぺんぎん",
+      "romaji": "pengin",
+      "english": "penguin"
+    },
+    {
+      "anchor": "bye",
+      "word": "じゃあね",
+      "reading": "じゃあね",
+      "romaji": "jaane",
+      "english": "Bye!"
+    },
+    {
+      "anchor": "pansy",
+      "word": "パンジー",
+      "reading": "ぱんじー",
+      "romaji": "panjii",
+      "english": "pansy"
+    },
+    {
+      "anchor": "ham",
+      "word": "ハム",
+      "reading": "はむ",
+      "romaji": "hamu",
+      "english": "ham"
+    },
+    {
+      "anchor": "online_banking",
+      "word": "インターネットバン",
+      "reading": "いんたーねっとばん",
+      "romaji": "intaanettoban",
+      "english": "online banking"
+    },
+    {
+      "anchor": "to_play_badminton",
+      "word": "バドミントンをする",
+      "reading": "ばどみんとんをする",
+      "romaji": "badomintonosuru",
+      "english": "to play badminton"
+    },
+    {
+      "anchor": "frames",
+      "word": "フレーム",
+      "reading": "ふれーむ",
+      "romaji": "fureemu",
+      "english": "frames"
+    },
+    {
+      "anchor": "cafeti_re",
+      "word": "コーヒープレス",
+      "reading": "こーひーぷれす",
+      "romaji": "koohiipuresu",
+      "english": "cafetière"
+    },
+    {
+      "anchor": "belt",
+      "word": "ベルト",
+      "reading": "べると",
+      "romaji": "beruto",
+      "english": "belt"
+    },
+    {
+      "anchor": "debit_credit_card",
+      "word": "トカード",
+      "reading": "とかーど",
+      "romaji": "tokaado",
+      "english": "debit/credit card"
+    },
+    {
+      "anchor": "heron",
+      "word": "サギ",
+      "reading": "さぎ",
+      "romaji": "sagi",
+      "english": "heron"
+    },
+    {
+      "anchor": "wakame_seaweed",
+      "word": "ワカメ",
+      "reading": "わかめ",
+      "romaji": "wakame",
+      "english": "wakame seaweed"
+    },
+    {
+      "anchor": "microchip",
+      "word": "マイクロチップ",
+      "reading": "まいくろちっぷ",
+      "romaji": "maikurochippu",
+      "english": "microchip"
+    },
+    {
+      "anchor": "tick",
+      "word": "ダニ",
+      "reading": "だに",
+      "romaji": "dani",
+      "english": "tick"
+    },
+    {
+      "anchor": "football_boots",
+      "word": "サッカーシューズ",
+      "reading": "さっかーしゅーず",
+      "romaji": "sakkaashuuzu",
+      "english": "football boots"
+    },
+    {
+      "anchor": "dress__casual",
+      "word": "ワンピース",
+      "reading": "わんぴーす",
+      "romaji": "wanpiisu",
+      "english": "dress (casual)"
+    },
+    {
+      "anchor": "cheetah",
+      "word": "チーター",
+      "reading": "ちーたー",
+      "romaji": "chiitaa",
+      "english": "cheetah"
+    },
+    {
+      "anchor": "paddleboarding",
+      "word": "パドルボード",
+      "reading": "ぱどるぼーど",
+      "romaji": "padoruboodo",
+      "english": "paddleboarding"
+    },
+    {
+      "anchor": "to_camp",
+      "word": "キャンプする",
+      "reading": "きゃんぷする",
+      "romaji": "kyanpusuru",
+      "english": "to camp"
+    },
+    {
+      "anchor": "skateboarding",
+      "word": "スケートボード",
+      "reading": "すけーとぼーど",
+      "romaji": "sukeetoboodo",
+      "english": "skateboarding"
+    },
+    {
+      "anchor": "singles",
+      "word": "シングルス",
+      "reading": "しんぐるす",
+      "romaji": "shingurusu",
+      "english": "singles"
+    },
+    {
+      "anchor": "salad_bowl",
+      "word": "サラダボウル",
+      "reading": "さらだぼうる",
+      "romaji": "saradabouru",
+      "english": "salad bowl"
+    },
+    {
+      "anchor": "game_controller",
+      "word": "ゲームコントローラ",
+      "reading": "げーむこんとろーら",
+      "romaji": "geemukontoroora",
+      "english": "game controller"
+    },
+    {
+      "anchor": "where_do_you_work",
+      "word": "すか",
+      "reading": "すか",
+      "romaji": "suka",
+      "english": "Where do you work?"
+    },
+    {
+      "anchor": "sportswear",
+      "word": "スポーツウェア",
+      "reading": "すぽーつうぇあ",
+      "romaji": "supootsuuea",
+      "english": "sportswear"
+    },
+    {
+      "anchor": "to_take_a_photo_selfie",
+      "word": "りする",
+      "reading": "りする",
+      "romaji": "risuru",
+      "english": "to take a photo/selfie"
+    },
+    {
+      "anchor": "bluetooth__headset",
+      "word": "ッドセット",
+      "reading": "っどせっと",
+      "romaji": "ddosetto",
+      "english": "Bluetooth® headset"
+    },
+    {
+      "anchor": "tweezers",
+      "word": "ピンセット",
+      "reading": "ぴんせっと",
+      "romaji": "pinsetto",
+      "english": "tweezers"
+    },
+    {
+      "anchor": "sofa_bed",
+      "word": "ソファーベッド",
+      "reading": "そふぁーべっど",
+      "romaji": "sofuaabeddo",
+      "english": "sofa bed"
+    },
+    {
+      "anchor": "dslr_camera",
+      "word": "ジカメ",
+      "reading": "じかめ",
+      "romaji": "jikame",
+      "english": "DSLR camera"
+    },
+    {
+      "anchor": "capsule",
+      "word": "カプセル",
+      "reading": "かぷせる",
+      "romaji": "kapuseru",
+      "english": "capsule"
+    },
+    {
+      "anchor": "flea",
+      "word": "ノミ",
+      "reading": "のみ",
+      "romaji": "nomi",
+      "english": "flea"
+    },
+    {
+      "anchor": "bonito_skipjack",
+      "word": "カツオ",
+      "reading": "かつお",
+      "romaji": "katsuo",
+      "english": "bonito/skipjack"
+    },
+    {
+      "anchor": "gym",
+      "word": "ジム",
+      "reading": "じむ",
+      "romaji": "jimu",
+      "english": "gym"
+    },
+    {
+      "anchor": "penalty_box",
+      "word": "ペナルティーボック",
+      "reading": "ぺなるてぃーぼっく",
+      "romaji": "penaruteiibokku",
+      "english": "penalty box"
+    },
+    {
+      "anchor": "carton",
+      "word": "カートン",
+      "reading": "かーとん",
+      "romaji": "kaaton",
+      "english": "carton"
+    },
+    {
+      "anchor": "lily",
+      "word": "ユリ",
+      "reading": "ゆり",
+      "romaji": "yuri",
+      "english": "lily"
+    },
+    {
+      "anchor": "balcony",
+      "word": "ベランダ",
+      "reading": "べらんだ",
+      "romaji": "beranda",
+      "english": "balcony"
+    },
+    {
+      "anchor": "ginger",
+      "word": "ショウガ",
+      "reading": "しょうが",
+      "romaji": "shouga",
+      "english": "ginger"
+    },
+    {
+      "anchor": "buckwheat_noodles",
+      "word": "そば",
+      "reading": "そば",
+      "romaji": "soba",
+      "english": "buckwheat noodles"
+    },
+    {
+      "anchor": "karaoke",
+      "word": "カラオケ",
+      "reading": "からおけ",
+      "romaji": "karaoke",
+      "english": "karaoke"
+    },
+    {
+      "anchor": "tennis_court",
+      "word": "テニスコート",
+      "reading": "てにすこーと",
+      "romaji": "tenisukooto",
+      "english": "tennis court"
+    },
+    {
+      "anchor": "smart",
+      "word": "きちんとした",
+      "reading": "きちんとした",
+      "romaji": "kichintoshita",
+      "english": "smart"
+    },
+    {
+      "anchor": "canoe",
+      "word": "カヌー",
+      "reading": "かぬー",
+      "romaji": "kanuu",
+      "english": "canoe"
+    },
+    {
+      "anchor": "beach_towel",
+      "word": "ビーチタオル",
+      "reading": "びーちたおる",
+      "romaji": "biichitaoru",
+      "english": "beach towel"
+    },
+    {
+      "anchor": "caterpillar",
+      "word": "イモムシ",
+      "reading": "いもむし",
+      "romaji": "imomushi",
+      "english": "caterpillar"
+    },
+    {
+      "anchor": "green_beans",
+      "word": "さやいんげん",
+      "reading": "さやいんげん",
+      "romaji": "sayaingen",
+      "english": "green beans"
+    },
+    {
+      "anchor": "rush_hour",
+      "word": "ラッシュアワー",
+      "reading": "らっしゅあわー",
+      "romaji": "rasshuawaa",
+      "english": "rush hour"
+    },
+    {
+      "anchor": "journalist",
+      "word": "ジャーナリスト",
+      "reading": "じゃーなりすと",
+      "romaji": "jaanarisuto",
+      "english": "journalist"
+    },
+    {
+      "anchor": "scanner",
+      "word": "スキャナ",
+      "reading": "すきゃな",
+      "romaji": "sukyana",
+      "english": "scanner"
+    },
+    {
+      "anchor": "leather_jacket",
+      "word": "レザージャケット",
+      "reading": "れざーじゃけっと",
+      "romaji": "rezaajaketto",
+      "english": "leather jacket"
+    },
+    {
+      "anchor": "yuzu",
+      "word": "ゆず",
+      "reading": "ゆず",
+      "romaji": "yuzu",
+      "english": "yuzu"
+    },
+    {
+      "anchor": "bus",
+      "word": "バス",
+      "reading": "ばす",
+      "romaji": "basu",
+      "english": "bus"
+    },
+    {
+      "anchor": "s_fub_do",
+      "word": "ラケット",
+      "reading": "らけっと",
+      "romaji": "raketto",
+      "english": "sāfubōdo"
+    },
+    {
+      "anchor": "whistle",
+      "word": "ホイッスル",
+      "reading": "ほいっする",
+      "romaji": "hoissuru",
+      "english": "whistle"
+    },
+    {
+      "anchor": "mountain_bike",
+      "word": "マウンテンバイク",
+      "reading": "まうんてんばいく",
+      "romaji": "mauntenbaiku",
+      "english": "mountain bike"
+    },
+    {
+      "anchor": "teenager",
+      "word": "ティーンエージャー",
+      "reading": "てぃーんえーじゃー",
+      "romaji": "teiineejaa",
+      "english": "teenager"
+    },
+    {
+      "anchor": "peach",
+      "word": "モモ",
+      "reading": "もも",
+      "romaji": "momo",
+      "english": "peach"
+    },
+    {
+      "anchor": "may_day",
+      "word": "メーデー",
+      "reading": "めーでー",
+      "romaji": "meedee",
+      "english": "May Day"
+    },
+    {
+      "anchor": "toast",
+      "word": "トースト",
+      "reading": "とーすと",
+      "romaji": "toosuto",
+      "english": "toast"
+    },
+    {
+      "anchor": "fig",
+      "word": "いちじく",
+      "reading": "いちじく",
+      "romaji": "ichijiku",
+      "english": "fig"
+    },
+    {
+      "anchor": "hostel",
+      "word": "ホステル",
+      "reading": "ほすてる",
+      "romaji": "hosuteru",
+      "english": "hostel"
+    },
+    {
+      "anchor": "dvd",
+      "word": "プレイヤー",
+      "reading": "ぷれいやー",
+      "romaji": "pureiyaa",
+      "english": "DVD／ブルーレイ"
+    },
+    {
+      "anchor": "cushion",
+      "word": "クッション",
+      "reading": "くっしょん",
+      "romaji": "kusshon",
+      "english": "cushion"
+    },
+    {
+      "anchor": "mayonnaise",
+      "word": "マヨネーズ",
+      "reading": "まよねーず",
+      "romaji": "mayoneezu",
+      "english": "mayonnaise"
+    },
+    {
+      "anchor": "swimming_pool",
+      "word": "プール",
+      "reading": "ぷーる",
+      "romaji": "puuru",
+      "english": "swimming pool"
+    },
+    {
+      "anchor": "bags",
+      "word": "かばん",
+      "reading": "かばん",
+      "romaji": "kaban",
+      "english": "bags"
+    },
+    {
+      "anchor": "petrol_station",
+      "word": "ガソリンスタンド",
+      "reading": "がそりんすたんど",
+      "romaji": "gasorinsutando",
+      "english": "petrol station"
+    },
+    {
+      "anchor": "banana",
+      "word": "バナナ",
+      "reading": "ばなな",
+      "romaji": "banana",
+      "english": "banana"
+    },
+    {
+      "anchor": "avocado",
+      "word": "アボカド",
+      "reading": "あぼかど",
+      "romaji": "abokado",
+      "english": "avocado"
+    },
+    {
+      "anchor": "wireless",
+      "word": "ワイヤレス",
+      "reading": "わいやれす",
+      "romaji": "waiyaresu",
+      "english": "wireless"
+    },
+    {
+      "anchor": "game__set_and_match",
+      "word": "チ",
+      "reading": "ち",
+      "romaji": "chi",
+      "english": "game, set and match"
+    },
+    {
+      "anchor": "japanese_abacus",
+      "word": "そろばん",
+      "reading": "そろばん",
+      "romaji": "soroban",
+      "english": "Japanese abacus"
+    },
+    {
+      "anchor": "hurdles",
+      "word": "ハードル",
+      "reading": "はーどる",
+      "romaji": "haadoru",
+      "english": "hurdles"
+    },
+    {
+      "anchor": "sewing_machine",
+      "word": "ミシン",
+      "reading": "みしん",
+      "romaji": "mishin",
+      "english": "sewing machine"
+    },
+    {
+      "anchor": "teapot",
+      "word": "ティーポット",
+      "reading": "てぃーぽっと",
+      "romaji": "teiipotto",
+      "english": "teapot"
+    },
+    {
+      "anchor": "buzzard",
+      "word": "ノスリ",
+      "reading": "のすり",
+      "romaji": "nosuri",
+      "english": "buzzard"
+    },
+    {
+      "anchor": "buttercup",
+      "word": "キンポウゲ",
+      "reading": "きんぽうげ",
+      "romaji": "kinpouge",
+      "english": "buttercup"
+    },
+    {
+      "anchor": "insulin",
+      "word": "インシュリン",
+      "reading": "いんしゅりん",
+      "romaji": "inshurin",
+      "english": "insulin"
+    },
+    {
+      "anchor": "lettuce",
+      "word": "レタス",
+      "reading": "れたす",
+      "romaji": "retasu",
+      "english": "lettuce"
+    },
+    {
+      "anchor": "rally",
+      "word": "ラリー",
+      "reading": "らりー",
+      "romaji": "rarii",
+      "english": "rally"
+    },
+    {
+      "anchor": "saw",
+      "word": "のこぎり",
+      "reading": "のこぎり",
+      "romaji": "nokogiri",
+      "english": "saw"
+    },
+    {
+      "anchor": "leathers",
+      "word": "レザースーツ",
+      "reading": "れざーすーつ",
+      "romaji": "rezaasuutsu",
+      "english": "leathers"
+    },
+    {
+      "anchor": "helmet",
+      "word": "ヘルメット",
+      "reading": "へるめっと",
+      "romaji": "herumetto",
+      "english": "helmet"
+    },
+    {
+      "anchor": "see_you_soon",
+      "word": "じゃあまた",
+      "reading": "じゃあまた",
+      "romaji": "jaamata",
+      "english": "See you soon."
+    },
+    {
+      "anchor": "tackle",
+      "word": "タックル",
+      "reading": "たっくる",
+      "romaji": "takkuru",
+      "english": "tackle"
+    },
+    {
+      "anchor": "to_upload_a_photo",
+      "word": "する",
+      "reading": "する",
+      "romaji": "suru",
+      "english": "to upload a photo"
+    },
+    {
+      "anchor": "mixing_bowl",
+      "word": "ボウル",
+      "reading": "ぼうる",
+      "romaji": "bouru",
+      "english": "mixing bowl"
+    },
+    {
+      "anchor": "slug",
+      "word": "ナメクジ",
+      "reading": "なめくじ",
+      "romaji": "namekuji",
+      "english": "slug"
+    },
+    {
+      "anchor": "wetsuit",
+      "word": "ウェットスーツ",
+      "reading": "うぇっとすーつ",
+      "romaji": "uettosuutsu",
+      "english": "wetsuit"
+    },
+    {
+      "anchor": "scissors",
+      "word": "はさみ",
+      "reading": "はさみ",
+      "romaji": "hasami",
+      "english": "scissors"
+    },
+    {
+      "anchor": "elbow",
+      "word": "ひじ",
+      "reading": "ひじ",
+      "romaji": "hiji",
+      "english": "elbow"
+    },
+    {
+      "anchor": "hand_mixer",
+      "word": "ハンドミキサー",
+      "reading": "はんどみきさー",
+      "romaji": "handomikisaa",
+      "english": "hand mixer"
+    },
+    {
+      "anchor": "to_take_down_a_tent",
+      "word": "テントをたたむ",
+      "reading": "てんとをたたむ",
+      "romaji": "tentootatamu",
+      "english": "to take down a tent"
+    },
+    {
+      "anchor": "goal",
+      "word": "ゴール",
+      "reading": "ごーる",
+      "romaji": "gooru",
+      "english": "goal"
+    },
+    {
+      "anchor": "chain",
+      "word": "チェーン",
+      "reading": "ちぇーん",
+      "romaji": "chieen",
+      "english": "chain"
+    },
+    {
+      "anchor": "cricket",
+      "word": "コオロギ",
+      "reading": "こおろぎ",
+      "romaji": "koorogi",
+      "english": "cricket"
+    },
+    {
+      "anchor": "when",
+      "word": "いつ",
+      "reading": "いつ",
+      "romaji": "itsu",
+      "english": "When...?"
+    },
+    {
+      "anchor": "to_have_a_flat_tyre",
+      "word": "パンクしている",
+      "reading": "ぱんくしている",
+      "romaji": "pankushiteiru",
+      "english": "to have a flat tyre"
+    },
+    {
+      "anchor": "surfing",
+      "word": "サーフィン",
+      "reading": "さーふぃん",
+      "romaji": "saafuin",
+      "english": "surfing"
+    },
+    {
+      "anchor": "apple",
+      "word": "リンゴ",
+      "reading": "りんご",
+      "romaji": "ringo",
+      "english": "apple"
+    },
+    {
+      "anchor": "personal_trainer",
+      "word": "ナー",
+      "reading": "なー",
+      "romaji": "naa",
+      "english": "personal trainer"
+    },
+    {
+      "anchor": "key_card",
+      "word": "カードキー",
+      "reading": "かーどきー",
+      "romaji": "kaadokii",
+      "english": "key card"
+    },
+    {
+      "anchor": "bear",
+      "word": "クマ",
+      "reading": "くま",
+      "romaji": "kuma",
+      "english": "bear"
+    },
+    {
+      "anchor": "catcher",
+      "word": "キャッチャー",
+      "reading": "きゃっちゃー",
+      "romaji": "kyacchaa",
+      "english": "catcher"
+    },
+    {
+      "anchor": "power_pack",
+      "word": "ク",
+      "reading": "く",
+      "romaji": "ku",
+      "english": "power pack"
+    },
+    {
+      "anchor": "bodysuit",
+      "word": "ロンパース",
+      "reading": "ろんぱーす",
+      "romaji": "ronpaasu",
+      "english": "bodysuit"
+    },
+    {
+      "anchor": "to_play",
+      "word": "ゲームをする",
+      "reading": "げーむをする",
+      "romaji": "geemuosuru",
+      "english": "to play"
+    },
+    {
+      "anchor": "happy_new_year",
+      "word": "うございます",
+      "reading": "うございます",
+      "romaji": "ugozaimasu",
+      "english": "Happy New Year!"
+    },
+    {
+      "anchor": "elephant",
+      "word": "ゾウ",
+      "reading": "ぞう",
+      "romaji": "zou",
+      "english": "elephant"
+    },
+    {
+      "anchor": "to_clean_the_worktops",
+      "word": "する",
+      "reading": "する",
+      "romaji": "suru",
+      "english": "to clean the worktops"
+    },
+    {
+      "anchor": "cardigan",
+      "word": "カーディガン",
+      "reading": "かーでぃがん",
+      "romaji": "kaadeigan",
+      "english": "cardigan"
+    },
+    {
+      "anchor": "to_download_upload",
+      "word": "アップロードする",
+      "reading": "あっぷろーどする",
+      "romaji": "appuroodosuru",
+      "english": "to download/upload"
+    },
+    {
+      "anchor": "armbands",
+      "word": "アームバンド",
+      "reading": "あーむばんど",
+      "romaji": "aamubando",
+      "english": "armbands"
+    },
+    {
+      "anchor": "daisy",
+      "word": "ヒナギク",
+      "reading": "ひなぎく",
+      "romaji": "hinagiku",
+      "english": "daisy"
+    },
+    {
+      "anchor": "nice",
+      "word": "いい",
+      "reading": "いい",
+      "romaji": "ii",
+      "english": "nice"
+    },
+    {
+      "anchor": "rowing_boat",
+      "word": "ト",
+      "reading": "と",
+      "romaji": "to",
+      "english": "rowing boat"
+    },
+    {
+      "anchor": "sea_cucumber",
+      "word": "なまこ",
+      "reading": "なまこ",
+      "romaji": "namako",
+      "english": "sea cucumber"
+    },
+    {
+      "anchor": "bunker",
+      "word": "バンカー",
+      "reading": "ばんかー",
+      "romaji": "bankaa",
+      "english": "bunker"
+    },
+    {
+      "anchor": "nail_varnish",
+      "word": "マニキュア",
+      "reading": "まにきゅあ",
+      "romaji": "manikyua",
+      "english": "nail varnish"
+    },
+    {
+      "anchor": "shirt",
+      "word": "シャツ",
+      "reading": "しゃつ",
+      "romaji": "shatsu",
+      "english": "shirt"
+    },
+    {
+      "anchor": "password",
+      "word": "パスワード",
+      "reading": "ぱすわーど",
+      "romaji": "pasuwaado",
+      "english": "password"
+    },
+    {
+      "anchor": "what_is_today_s_date",
+      "word": "か",
+      "reading": "か",
+      "romaji": "ka",
+      "english": "What is today’s date?"
+    },
+    {
+      "anchor": "lion",
+      "word": "ライオン",
+      "reading": "らいおん",
+      "romaji": "raion",
+      "english": "lion"
+    },
+    {
+      "anchor": "bluetooth__headset",
+      "word": "ブルートゥースヘ",
+      "reading": "ぶるーとぅーすへ",
+      "romaji": "buruutouusuhe",
+      "english": "Bluetooth® headset"
+    },
+    {
+      "anchor": "frying_pan",
+      "word": "フライパン",
+      "reading": "ふらいぱん",
+      "romaji": "furaipan",
+      "english": "frying pan"
+    },
+    {
+      "anchor": "i_m_thirsty",
+      "word": "す",
+      "reading": "す",
+      "romaji": "su",
+      "english": "I’m thirsty."
+    },
+    {
+      "anchor": "dove",
+      "word": "ハト",
+      "reading": "はと",
+      "romaji": "hato",
+      "english": "dove"
+    },
+    {
+      "anchor": "spikes",
+      "word": "スパイク",
+      "reading": "すぱいく",
+      "romaji": "supaiku",
+      "english": "spikes"
+    },
+    {
+      "anchor": "blister",
+      "word": "まめ",
+      "reading": "まめ",
+      "romaji": "mame",
+      "english": "blister"
+    },
+    {
+      "anchor": "juice",
+      "word": "ジュース",
+      "reading": "じゅーす",
+      "romaji": "juusu",
+      "english": "juice"
+    },
+    {
+      "anchor": "where_are_you_from",
+      "word": "か",
+      "reading": "か",
+      "romaji": "ka",
+      "english": "Where are you from?"
+    },
+    {
+      "anchor": "to_order_room_service",
+      "word": "ルームサービスを",
+      "reading": "るーむさーびすを",
+      "romaji": "ruumusaabisuo",
+      "english": "to order room service"
+    },
+    {
+      "anchor": "beak",
+      "word": "くちばし",
+      "reading": "くちばし",
+      "romaji": "kuchibashi",
+      "english": "beak"
+    },
+    {
+      "anchor": "salmon",
+      "word": "サケ",
+      "reading": "さけ",
+      "romaji": "sake",
+      "english": "salmon"
+    },
+    {
+      "anchor": "where_do_you_live",
+      "word": "すか",
+      "reading": "すか",
+      "romaji": "suka",
+      "english": "Where do you live?"
+    },
+    {
+      "anchor": "forehand",
+      "word": "フォアハンド",
+      "reading": "ふぉあはんど",
+      "romaji": "fuoahando",
+      "english": "forehand"
+    },
+    {
+      "anchor": "tent_peg",
+      "word": "テントペグ",
+      "reading": "てんとぺぐ",
+      "romaji": "tentopegu",
+      "english": "tent peg"
+    },
+    {
+      "anchor": "clam",
+      "word": "アサリ",
+      "reading": "あさり",
+      "romaji": "asari",
+      "english": "clam"
+    },
+    {
+      "anchor": "blue_cheese",
+      "word": "ブルーチーズ",
+      "reading": "ぶるーちーず",
+      "romaji": "buruuchiizu",
+      "english": "blue cheese"
+    },
+    {
+      "anchor": "sparrow",
+      "word": "スズメ",
+      "reading": "すずめ",
+      "romaji": "suzume",
+      "english": "sparrow"
+    },
+    {
+      "anchor": "hotel",
+      "word": "ホテル",
+      "reading": "ほてる",
+      "romaji": "hoteru",
+      "english": "hotel"
+    },
+    {
+      "anchor": "gearbox",
+      "word": "ギアボックス",
+      "reading": "ぎあぼっくす",
+      "romaji": "giabokkusu",
+      "english": "gearbox"
+    },
+    {
+      "anchor": "toys",
+      "word": "おもちゃ",
+      "reading": "おもちゃ",
+      "romaji": "omocha",
+      "english": "toys"
+    },
+    {
+      "anchor": "virus",
+      "word": "ウィールス",
+      "reading": "うぃーるす",
+      "romaji": "uiirusu",
+      "english": "virus"
+    },
+    {
+      "anchor": "food_processor",
+      "word": "フードプロセッサー",
+      "reading": "ふーどぷろせっさー",
+      "romaji": "fuudopurosessaa",
+      "english": "food processor"
+    },
+    {
+      "anchor": "table",
+      "word": "テーブル",
+      "reading": "てーぶる",
+      "romaji": "teeburu",
+      "english": "table"
+    },
+    {
+      "anchor": "cod",
+      "word": "タラ",
+      "reading": "たら",
+      "romaji": "tara",
+      "english": "cod"
+    },
+    {
+      "anchor": "snake",
+      "word": "ヘビ",
+      "reading": "へび",
+      "romaji": "hebi",
+      "english": "snake"
+    },
+    {
+      "anchor": "bamboo_shoots",
+      "word": "タケノコ",
+      "reading": "たけのこ",
+      "romaji": "takenoko",
+      "english": "bamboo shoots"
+    },
+    {
+      "anchor": "website",
+      "word": "ウェブサイト",
+      "reading": "うぇぶさいと",
+      "romaji": "uebusaito",
+      "english": "website"
+    },
+    {
+      "anchor": "back",
+      "word": "バックス",
+      "reading": "ばっくす",
+      "romaji": "bakkusu",
+      "english": "back"
+    },
+    {
+      "anchor": "doubles",
+      "word": "ダブルス",
+      "reading": "だぶるす",
+      "romaji": "daburusu",
+      "english": "doubles"
+    },
+    {
+      "anchor": "knee",
+      "word": "ひざ",
+      "reading": "ひざ",
+      "romaji": "hiza",
+      "english": "knee"
+    },
+    {
+      "anchor": "leisure_centre",
+      "word": "レジャーセンター",
+      "reading": "れじゃーせんたー",
+      "romaji": "rejaasentaa",
+      "english": "leisure centre"
+    },
+    {
+      "anchor": "budgerigar",
+      "word": "セキセイインコ",
+      "reading": "せきせいいんこ",
+      "romaji": "sekiseiinko",
+      "english": "budgerigar"
+    },
+    {
+      "anchor": "free_throw",
+      "word": "フリースロー",
+      "reading": "ふりーすろー",
+      "romaji": "furiisuroo",
+      "english": "free throw"
+    },
+    {
+      "anchor": "fruit_juice",
+      "word": "フルーツジュース",
+      "reading": "ふるーつじゅーす",
+      "romaji": "furuutsujuusu",
+      "english": "fruit juice"
+    },
+    {
+      "anchor": "gateball",
+      "word": "ゲートボール",
+      "reading": "げーとぼーる",
+      "romaji": "geetobooru",
+      "english": "gateball"
+    },
+    {
+      "anchor": "bus_station",
+      "word": "バスターミナル",
+      "reading": "ばすたーみなる",
+      "romaji": "basutaaminaru",
+      "english": "bus station"
+    },
+    {
+      "anchor": "you_re_welcome",
+      "word": "まして",
+      "reading": "まして",
+      "romaji": "mashite",
+      "english": "You’re welcome."
+    },
+    {
+      "anchor": "penalty_box",
+      "word": "ペナルティーボックス",
+      "reading": "ぺなるてぃーぼっくす",
+      "romaji": "penaruteiibokkusu",
+      "english": "penalty box"
+    },
+    {
+      "anchor": "jogging",
+      "word": "ジョギング",
+      "reading": "じょぎんぐ",
+      "romaji": "jogingu",
+      "english": "jogging"
+    },
+    {
+      "anchor": "golf_buggy",
+      "word": "ゴルフカート",
+      "reading": "ごるふかーと",
+      "romaji": "gorufukaato",
+      "english": "golf buggy"
+    },
+    {
+      "anchor": "japanese_stew",
+      "word": "おでん",
+      "reading": "おでん",
+      "romaji": "oden",
+      "english": "Japanese stew"
+    },
+    {
+      "anchor": "sushi",
+      "word": "すし",
+      "reading": "すし",
+      "romaji": "sushi",
+      "english": "sushi"
+    },
+    {
+      "anchor": "notebook",
+      "word": "ノート",
+      "reading": "のーと",
+      "romaji": "nooto",
+      "english": "notebook"
+    },
+    {
+      "anchor": "airbag",
+      "word": "エアバッグ",
+      "reading": "えあばっぐ",
+      "romaji": "eabaggu",
+      "english": "airbag"
+    },
+    {
+      "anchor": "compact_camera",
+      "word": "コンパクトカメラ",
+      "reading": "こんぱくとかめら",
+      "romaji": "konpakutokamera",
+      "english": "compact camera"
+    },
+    {
+      "anchor": "i_have_a_partner",
+      "word": "パートナーがいま",
+      "reading": "ぱーとなーがいま",
+      "romaji": "paatonaagaima",
+      "english": "I have a partner."
+    },
+    {
+      "anchor": "oars",
+      "word": "オール",
+      "reading": "おーる",
+      "romaji": "ooru",
+      "english": "oars"
+    },
+    {
+      "anchor": "the_day_after_tomorrow",
+      "word": "あさって",
+      "reading": "あさって",
+      "romaji": "asatte",
+      "english": "the day after tomorrow"
+    },
+    {
+      "anchor": "shopping_centre",
+      "word": "ショッピングセン",
+      "reading": "しょっぴんぐせん",
+      "romaji": "shoppingusen",
+      "english": "shopping centre"
+    },
+    {
+      "anchor": "glass",
+      "word": "コップ",
+      "reading": "こっぷ",
+      "romaji": "koppu",
+      "english": "glass"
+    },
+    {
+      "anchor": "moist_towel",
+      "word": "おしぼり",
+      "reading": "おしぼり",
+      "romaji": "oshibori",
+      "english": "moist towel"
+    },
+    {
+      "anchor": "teaspoon",
+      "word": "ティースプーン",
+      "reading": "てぃーすぷーん",
+      "romaji": "teiisupuun",
+      "english": "teaspoon"
+    },
+    {
+      "anchor": "garden_hose",
+      "word": "ホース",
+      "reading": "ほーす",
+      "romaji": "hoosu",
+      "english": "garden hose"
+    },
+    {
+      "anchor": "sports",
+      "word": "スポーツ",
+      "reading": "すぽーつ",
+      "romaji": "supootsu",
+      "english": "sports"
+    },
+    {
+      "anchor": "pet_carrier",
+      "word": "ペットキャリー",
+      "reading": "ぺっときゃりー",
+      "romaji": "pettokyarii",
+      "english": "pet carrier"
+    },
+    {
+      "anchor": "vocabulary",
+      "word": "けが",
+      "reading": "けが",
+      "romaji": "kega",
+      "english": "vocabulary"
+    },
+    {
+      "anchor": "laptop",
+      "word": "ップトップ",
+      "reading": "っぷとっぷ",
+      "romaji": "pputoppu",
+      "english": "laptop"
+    },
+    {
+      "anchor": "butterfly",
+      "word": "チョウ",
+      "reading": "ちょう",
+      "romaji": "chou",
+      "english": "butterfly"
+    },
+    {
+      "anchor": "tv",
+      "word": "テレビ",
+      "reading": "てれび",
+      "romaji": "terebi",
+      "english": "TV"
+    },
+    {
+      "anchor": "jazz",
+      "word": "ジャズ",
+      "reading": "じゃず",
+      "romaji": "jazu",
+      "english": "jazz"
+    },
+    {
+      "anchor": "clingfilm",
+      "word": "ラップ",
+      "reading": "らっぷ",
+      "romaji": "rappu",
+      "english": "clingfilm"
+    },
+    {
+      "anchor": "spade",
+      "word": "シャベル",
+      "reading": "しゃべる",
+      "romaji": "shaberu",
+      "english": "spade"
+    },
+    {
+      "anchor": "later",
+      "word": "あとで",
+      "reading": "あとで",
+      "romaji": "atode",
+      "english": "later"
+    },
+    {
+      "anchor": "crampons",
+      "word": "アイゼン",
+      "reading": "あいぜん",
+      "romaji": "aizen",
+      "english": "crampons"
+    },
+    {
+      "anchor": "basket",
+      "word": "バスケット",
+      "reading": "ばすけっと",
+      "romaji": "basuketto",
+      "english": "basket"
+    },
+    {
+      "anchor": "rowing_boat",
+      "word": "オールでこぐボー",
+      "reading": "おーるでこぐぼー",
+      "romaji": "oorudekoguboo",
+      "english": "rowing boat"
+    },
+    {
+      "anchor": "tuna",
+      "word": "マグロ",
+      "reading": "まぐろ",
+      "romaji": "maguro",
+      "english": "tuna"
+    },
+    {
+      "anchor": "ring_binder",
+      "word": "バインダー",
+      "reading": "ばいんだー",
+      "romaji": "baindaa",
+      "english": "ring binder"
+    },
+    {
+      "anchor": "i_m_hot",
+      "word": "あついです",
+      "reading": "あついです",
+      "romaji": "atsuidesu",
+      "english": "I’m hot."
+    },
+    {
+      "anchor": "aerial",
+      "word": "アンテナ",
+      "reading": "あんてな",
+      "romaji": "antena",
+      "english": "aerial"
+    },
+    {
+      "anchor": "skier",
+      "word": "スキーヤー",
+      "reading": "すきーやー",
+      "romaji": "sukiiyaa",
+      "english": "skier"
+    },
+    {
+      "anchor": "gym_instructor",
+      "word": "インストラクター",
+      "reading": "いんすとらくたー",
+      "romaji": "insutorakutaa",
+      "english": "gym instructor"
+    },
+    {
+      "anchor": "giraffe",
+      "word": "キリン",
+      "reading": "きりん",
+      "romaji": "kirin",
+      "english": "giraffe"
+    },
+    {
+      "anchor": "excuse_me",
+      "word": "すみません",
+      "reading": "すみません",
+      "romaji": "sumimasen",
+      "english": "Excuse me."
+    },
+    {
+      "anchor": "reflexology",
+      "word": "リフレクソロジー",
+      "reading": "りふれくそろじー",
+      "romaji": "rifurekusorojii",
+      "english": "reflexology"
+    },
+    {
+      "anchor": "dental_floss",
+      "word": "デンタルフロス",
+      "reading": "でんたるふろす",
+      "romaji": "dentarufurosu",
+      "english": "dental floss"
+    },
+    {
+      "anchor": "goggles",
+      "word": "ゴーグル",
+      "reading": "ごーぐる",
+      "romaji": "googuru",
+      "english": "goggles"
+    },
+    {
+      "anchor": "header",
+      "word": "ヘディング",
+      "reading": "へでぃんぐ",
+      "romaji": "hedeingu",
+      "english": "header"
+    },
+    {
+      "anchor": "sweetcorn",
+      "word": "トウモロコシ",
+      "reading": "とうもろこし",
+      "romaji": "toumorokoshi",
+      "english": "sweetcorn"
+    },
+    {
+      "anchor": "sheets",
+      "word": "シーツ",
+      "reading": "しーつ",
+      "romaji": "shiitsu",
+      "english": "sheets"
+    },
+    {
+      "anchor": "gearstick",
+      "word": "シフトレバー",
+      "reading": "しふとればー",
+      "romaji": "shifutorebaa",
+      "english": "gearstick"
+    },
+    {
+      "anchor": "pineapple",
+      "word": "パイナップル",
+      "reading": "ぱいなっぷる",
+      "romaji": "painappuru",
+      "english": "pineapple"
+    },
+    {
+      "anchor": "do_you_work_study",
+      "word": "いますか",
+      "reading": "いますか",
+      "romaji": "imasuka",
+      "english": "Do you work/study?"
+    },
+    {
+      "anchor": "band",
+      "word": "バンド",
+      "reading": "ばんど",
+      "romaji": "bando",
+      "english": "band"
+    },
+    {
+      "anchor": "i_m_hungry",
+      "word": "す",
+      "reading": "す",
+      "romaji": "su",
+      "english": "I’m hungry."
+    },
+    {
+      "anchor": "file",
+      "word": "ファイル",
+      "reading": "ふぁいる",
+      "romaji": "fuairu",
+      "english": "file"
+    },
+    {
+      "anchor": "rearview_mirror",
+      "word": "バックミラー",
+      "reading": "ばっくみらー",
+      "romaji": "bakkumiraa",
+      "english": "rearview mirror"
+    },
+    {
+      "anchor": "to_ski__off_piste",
+      "word": "スキーをする",
+      "reading": "すきーをする",
+      "romaji": "sukiiosuru",
+      "english": "to ski (off-piste)"
+    },
+    {
+      "anchor": "cereal",
+      "word": "シリアル",
+      "reading": "しりある",
+      "romaji": "shiriaru",
+      "english": "cereal"
+    },
+    {
+      "anchor": "homeware",
+      "word": "インテリア",
+      "reading": "いんてりあ",
+      "romaji": "interia",
+      "english": "homeware"
+    },
+    {
+      "anchor": "medal",
+      "word": "メダル",
+      "reading": "めだる",
+      "romaji": "medaru",
+      "english": "medal"
+    },
+    {
+      "anchor": "annoyed",
+      "word": "イライラしています",
+      "reading": "いらいらしています",
+      "romaji": "irairashiteimasu",
+      "english": "annoyed"
+    },
+    {
+      "anchor": "yes",
+      "word": "はい",
+      "reading": "はい",
+      "romaji": "hai",
+      "english": "Yes."
+    },
+    {
+      "anchor": "baguette",
+      "word": "フランスパン",
+      "reading": "ふらんすぱん",
+      "romaji": "furansupan",
+      "english": "baguette"
+    },
+    {
+      "anchor": "torai_o_kimeru",
+      "word": "ウォータースポーツ",
+      "reading": "うぉーたーすぽーつ",
+      "romaji": "uootaasupootsu",
+      "english": "torai o kimeru"
+    },
+    {
+      "anchor": "forward",
+      "word": "フォワード",
+      "reading": "ふぉわーど",
+      "romaji": "fuowaado",
+      "english": "forward"
+    },
+    {
+      "anchor": "canary",
+      "word": "カナリア",
+      "reading": "かなりあ",
+      "romaji": "kanaria",
+      "english": "canary"
+    },
+    {
+      "anchor": "the_pill",
+      "word": "ピル",
+      "reading": "ぴる",
+      "romaji": "piru",
+      "english": "the pill"
+    },
+    {
+      "anchor": "pushchair",
+      "word": "ベビーカー",
+      "reading": "べびーかー",
+      "romaji": "bebiikaa",
+      "english": "pushchair"
+    },
+    {
+      "anchor": "shower",
+      "word": "シャワー",
+      "reading": "しゃわー",
+      "romaji": "shawaa",
+      "english": "shower"
+    },
+    {
+      "anchor": "honey",
+      "word": "ハチミツ",
+      "reading": "はちみつ",
+      "romaji": "hachimitsu",
+      "english": "honey"
+    },
+    {
+      "anchor": "thank_you",
+      "word": "ありがとうござい",
+      "reading": "ありがとうござい",
+      "romaji": "arigatougozai",
+      "english": "Thank you."
+    },
+    {
+      "anchor": "cross_trainer",
+      "word": "クロストレーナー",
+      "reading": "くろすとれーなー",
+      "romaji": "kurosutoreenaa",
+      "english": "cross trainer"
+    },
+    {
+      "anchor": "strawberry",
+      "word": "イチゴ",
+      "reading": "いちご",
+      "romaji": "ichigo",
+      "english": "strawberry"
+    },
+    {
+      "anchor": "sake_flask",
+      "word": "とっくり",
+      "reading": "とっくり",
+      "romaji": "tokkuri",
+      "english": "sake flask"
+    },
+    {
+      "anchor": "mouth_organ",
+      "word": "ハモニカ",
+      "reading": "はもにか",
+      "romaji": "hamonika",
+      "english": "mouth organ"
+    },
+    {
+      "anchor": "better",
+      "word": "よくなりました",
+      "reading": "よくなりました",
+      "romaji": "yokunarimashita",
+      "english": "better"
+    },
+    {
+      "anchor": "plum",
+      "word": "スモモ",
+      "reading": "すもも",
+      "romaji": "sumomo",
+      "english": "plum"
+    },
+    {
+      "anchor": "monitor",
+      "word": "モニター",
+      "reading": "もにたー",
+      "romaji": "monitaa",
+      "english": "monitor"
+    },
+    {
+      "anchor": "vinyl_record",
+      "word": "アナログレコード",
+      "reading": "あなろぐれこーど",
+      "romaji": "anarogurekoodo",
+      "english": "vinyl record"
+    },
+    {
+      "anchor": "mane",
+      "word": "たてがみ",
+      "reading": "たてがみ",
+      "romaji": "tategami",
+      "english": "mane"
+    },
+    {
+      "anchor": "engine",
+      "word": "エンジン",
+      "reading": "えんじん",
+      "romaji": "enjin",
+      "english": "engine"
+    },
+    {
+      "anchor": "tennis",
+      "word": "テニス",
+      "reading": "てにす",
+      "romaji": "tenisu",
+      "english": "tennis"
+    },
+    {
+      "anchor": "double_bed",
+      "word": "ダブルベッド",
+      "reading": "だぶるべっど",
+      "romaji": "daburubeddo",
+      "english": "double bed"
+    },
+    {
+      "anchor": "chinese_noodles",
+      "word": "ラーメン",
+      "reading": "らーめん",
+      "romaji": "raamen",
+      "english": "Chinese noodles"
+    },
+    {
+      "anchor": "miso_soup_bowl",
+      "word": "おわん",
+      "reading": "おわん",
+      "romaji": "owan",
+      "english": "miso soup bowl"
+    },
+    {
+      "anchor": "i_m_at_university",
+      "word": "ます",
+      "reading": "ます",
+      "romaji": "masu",
+      "english": "I’m at university."
+    },
+    {
+      "anchor": "surfer",
+      "word": "サーファー",
+      "reading": "さーふぁー",
+      "romaji": "saafuaa",
+      "english": "surfer"
+    },
+    {
+      "anchor": "ice_hockey",
+      "word": "アイスホッケー",
+      "reading": "あいすほっけー",
+      "romaji": "aisuhokkee",
+      "english": "ice hockey"
+    },
+    {
+      "anchor": "sponge_cake",
+      "word": "カステラ",
+      "reading": "かすてら",
+      "romaji": "kasutera",
+      "english": "sponge cake"
+    },
+    {
+      "anchor": "rope",
+      "word": "ロープ",
+      "reading": "ろーぷ",
+      "romaji": "roopu",
+      "english": "rope"
+    },
+    {
+      "anchor": "danish_pastry",
+      "word": "デニッシュペースト",
+      "reading": "でにっしゅぺーすと",
+      "romaji": "denisshupeesuto",
+      "english": "Danish pastry"
+    },
+    {
+      "anchor": "monkey",
+      "word": "サル",
+      "reading": "さる",
+      "romaji": "saru",
+      "english": "monkey"
+    },
+    {
+      "anchor": "stopwatch",
+      "word": "ストップウォッチ",
+      "reading": "すとっぷうぉっち",
+      "romaji": "sutoppuuocchi",
+      "english": "stopwatch"
+    },
+    {
+      "anchor": "lily_of_the_valley",
+      "word": "スズラン",
+      "reading": "すずらん",
+      "romaji": "suzuran",
+      "english": "lily-of-the-valley"
+    },
+    {
+      "anchor": "squash_racket",
+      "word": "スカッシュラケット",
+      "reading": "すかっしゅらけっと",
+      "romaji": "sukasshuraketto",
+      "english": "squash racket"
+    },
+    {
+      "anchor": "striker",
+      "word": "ストライカー",
+      "reading": "すとらいかー",
+      "romaji": "sutoraikaa",
+      "english": "striker"
+    },
+    {
+      "anchor": "clutch",
+      "word": "クラッチ",
+      "reading": "くらっち",
+      "romaji": "kuracchi",
+      "english": "clutch"
+    },
+    {
+      "anchor": "single_room",
+      "word": "シングルルーム",
+      "reading": "しんぐるるーむ",
+      "romaji": "shingururuumu",
+      "english": "single room"
+    },
+    {
+      "anchor": "snail",
+      "word": "カタツムリ",
+      "reading": "かたつむり",
+      "romaji": "katatsumuri",
+      "english": "snail"
+    },
+    {
+      "anchor": "try",
+      "word": "トライ",
+      "reading": "とらい",
+      "romaji": "torai",
+      "english": "try"
+    },
+    {
+      "anchor": "necklace",
+      "word": "ネックレス",
+      "reading": "ねっくれす",
+      "romaji": "nekkuresu",
+      "english": "necklace"
+    },
+    {
+      "anchor": "shopping_centre",
+      "word": "ター",
+      "reading": "たー",
+      "romaji": "taa",
+      "english": "shopping centre"
+    },
+    {
+      "anchor": "crash_helmet",
+      "word": "メット",
+      "reading": "めっと",
+      "romaji": "metto",
+      "english": "crash helmet"
+    },
+    {
+      "anchor": "fashion",
+      "word": "ファッション",
+      "reading": "ふぁっしょん",
+      "romaji": "fuasshon",
+      "english": "fashion"
+    },
+    {
+      "anchor": "shin",
+      "word": "むこうずね",
+      "reading": "むこうずね",
+      "romaji": "mukouzune",
+      "english": "shin"
+    },
+    {
+      "anchor": "nightlife",
+      "word": "ナイトライフ",
+      "reading": "ないとらいふ",
+      "romaji": "naitoraifu",
+      "english": "nightlife"
+    },
+    {
+      "anchor": "lotus_root",
+      "word": "レンコン",
+      "reading": "れんこん",
+      "romaji": "renkon",
+      "english": "lotus root"
+    },
+    {
+      "anchor": "trainers",
+      "word": "スニーカー",
+      "reading": "すにーかー",
+      "romaji": "suniikaa",
+      "english": "trainers"
+    },
+    {
+      "anchor": "onigiri",
+      "word": "おにぎり",
+      "reading": "おにぎり",
+      "romaji": "onigiri",
+      "english": "onigiri"
+    },
+    {
+      "anchor": "spanner",
+      "word": "スパナ",
+      "reading": "すぱな",
+      "romaji": "supana",
+      "english": "spanner"
+    },
+    {
+      "anchor": "turtle",
+      "word": "ウミガメ",
+      "reading": "うみがめ",
+      "romaji": "umigame",
+      "english": "turtle"
+    },
+    {
+      "anchor": "girlfriend",
+      "word": "ガールフレンド",
+      "reading": "がーるふれんど",
+      "romaji": "gaarufurendo",
+      "english": "girlfriend"
+    },
+    {
+      "anchor": "bed",
+      "word": "ベッド",
+      "reading": "べっど",
+      "romaji": "beddo",
+      "english": "bed"
+    },
+    {
+      "anchor": "leather_gloves",
+      "word": "レザーグローブ",
+      "reading": "れざーぐろーぶ",
+      "romaji": "rezaaguroobu",
+      "english": "leather gloves"
+    },
+    {
+      "anchor": "remote_control",
+      "word": "リモコン",
+      "reading": "りもこん",
+      "romaji": "rimokon",
+      "english": "remote control"
+    },
+    {
+      "anchor": "gluten_free",
+      "word": "いない",
+      "reading": "いない",
+      "romaji": "inai",
+      "english": "gluten-free"
+    },
+    {
+      "anchor": "defender",
+      "word": "ディフェンダー",
+      "reading": "でぃふぇんだー",
+      "romaji": "deifuendaa",
+      "english": "defender"
+    },
+    {
+      "anchor": "exercise_bike",
+      "word": "エアロバイク",
+      "reading": "えあろばいく",
+      "romaji": "earobaiku",
+      "english": "exercise bike"
+    },
+    {
+      "anchor": "start_finish_line",
+      "word": "イン",
+      "reading": "いん",
+      "romaji": "in",
+      "english": "start/finish line"
+    },
+    {
+      "anchor": "reflexologist",
+      "word": "リフロレクソロジスト",
+      "reading": "りふろれくそろじすと",
+      "romaji": "rifurorekusorojisuto",
+      "english": "reflexologist"
+    },
+    {
+      "anchor": "honeysuckle",
+      "word": "スイカズラ",
+      "reading": "すいかずら",
+      "romaji": "suikazura",
+      "english": "honeysuckle"
+    },
+    {
+      "anchor": "hairspray",
+      "word": "ヘアスプレー",
+      "reading": "へあすぷれー",
+      "romaji": "heasupuree",
+      "english": "hairspray"
+    },
+    {
+      "anchor": "ferry",
+      "word": "フェリー",
+      "reading": "ふぇりー",
+      "romaji": "fuerii",
+      "english": "ferry"
+    },
+    {
+      "anchor": "poppy",
+      "word": "ケシ",
+      "reading": "けし",
+      "romaji": "keshi",
+      "english": "poppy"
+    },
+    {
+      "anchor": "coffee_jelly",
+      "word": "コーヒーゼリー",
+      "reading": "こーひーぜりー",
+      "romaji": "koohiizerii",
+      "english": "coffee jelly"
+    },
+    {
+      "anchor": "christmas_eve",
+      "word": "クリスマスイブ",
+      "reading": "くりすますいぶ",
+      "romaji": "kurisumasuibu",
+      "english": "Christmas Eve"
+    },
+    {
+      "anchor": "taxi_rank",
+      "word": "タクシーのりば",
+      "reading": "たくしーのりば",
+      "romaji": "takushiinoriba",
+      "english": "taxi rank"
+    },
+    {
+      "anchor": "berry",
+      "word": "ベリー",
+      "reading": "べりー",
+      "romaji": "berii",
+      "english": "berry"
+    },
+    {
+      "anchor": "net",
+      "word": "ネット",
+      "reading": "ねっと",
+      "romaji": "netto",
+      "english": "net"
+    },
+    {
+      "anchor": "platform",
+      "word": "ホーム",
+      "reading": "ほーむ",
+      "romaji": "hoomu",
+      "english": "platform"
+    },
+    {
+      "anchor": "bikini",
+      "word": "ビキニ",
+      "reading": "びきに",
+      "romaji": "bikini",
+      "english": "bikini"
+    },
+    {
+      "anchor": "gate",
+      "word": "ゲート",
+      "reading": "げーと",
+      "romaji": "geeto",
+      "english": "gate"
+    },
+    {
+      "anchor": "gauze",
+      "word": "ガーゼ",
+      "reading": "がーぜ",
+      "romaji": "gaaze",
+      "english": "gauze"
+    },
+    {
+      "anchor": "to_sneeze",
+      "word": "くしゃみをする",
+      "reading": "くしゃみをする",
+      "romaji": "kushamiosuru",
+      "english": "to sneeze"
+    },
+    {
+      "anchor": "minibar",
+      "word": "ミニバー",
+      "reading": "みにばー",
+      "romaji": "minibaa",
+      "english": "minibar"
+    },
+    {
+      "anchor": "child_seat",
+      "word": "チャイルドシート",
+      "reading": "ちゃいるどしーと",
+      "romaji": "chairudoshiito",
+      "english": "child seat"
+    },
+    {
+      "anchor": "presentation",
+      "word": "プレゼン",
+      "reading": "ぷれぜん",
+      "romaji": "purezen",
+      "english": "presentation"
+    },
+    {
+      "anchor": "bucket",
+      "word": "バケツ",
+      "reading": "ばけつ",
+      "romaji": "baketsu",
+      "english": "bucket"
+    },
+    {
+      "anchor": "orchid",
+      "word": "ラン",
+      "reading": "らん",
+      "romaji": "ran",
+      "english": "orchid"
+    },
+    {
+      "anchor": "willow",
+      "word": "ヤナギ",
+      "reading": "やなぎ",
+      "romaji": "yanagi",
+      "english": "willow"
+    },
+    {
+      "anchor": "campus",
+      "word": "キャンパス",
+      "reading": "きゃんぱす",
+      "romaji": "kyanpasu",
+      "english": "campus"
+    },
+    {
+      "anchor": "wrestling",
+      "word": "レスリング",
+      "reading": "れすりんぐ",
+      "romaji": "resuringu",
+      "english": "wrestling"
+    },
+    {
+      "anchor": "economy_class",
+      "word": "エコノミークラス",
+      "reading": "えこのみーくらす",
+      "romaji": "ekonomiikurasu",
+      "english": "economy class"
+    },
+    {
+      "anchor": "tennis_ball",
+      "word": "テニスのボール",
+      "reading": "てにすのぼーる",
+      "romaji": "tenisunobooru",
+      "english": "tennis ball"
+    },
+    {
+      "anchor": "pacific_saury",
+      "word": "サンマ",
+      "reading": "さんま",
+      "romaji": "sanma",
+      "english": "Pacific saury"
+    },
+    {
+      "anchor": "to_smell",
+      "word": "においをかぐ",
+      "reading": "においをかぐ",
+      "romaji": "nioiokagu",
+      "english": "to smell"
+    },
+    {
+      "anchor": "carpet",
+      "word": "カーペット",
+      "reading": "かーぺっと",
+      "romaji": "kaapetto",
+      "english": "carpet"
+    },
+    {
+      "anchor": "flute",
+      "word": "フルート",
+      "reading": "ふるーと",
+      "romaji": "furuuto",
+      "english": "flute"
+    },
+    {
+      "anchor": "japanese_stock",
+      "word": "だし",
+      "reading": "だし",
+      "romaji": "dashi",
+      "english": "Japanese stock"
+    },
+    {
+      "anchor": "data",
+      "word": "データ",
+      "reading": "でーた",
+      "romaji": "deeta",
+      "english": "data"
+    },
+    {
+      "anchor": "spray",
+      "word": "スプレー",
+      "reading": "すぷれー",
+      "romaji": "supuree",
+      "english": "spray"
+    },
+    {
+      "anchor": "helicopter",
+      "word": "ヘリコプター",
+      "reading": "へりこぷたー",
+      "romaji": "herikoputaa",
+      "english": "helicopter"
+    },
+    {
+      "anchor": "soundbar",
+      "word": "サウンドバー",
+      "reading": "さうんどばー",
+      "romaji": "saundobaa",
+      "english": "soundbar"
+    },
+    {
+      "anchor": "short_term_let",
+      "word": "ウィークリーマンシ",
+      "reading": "うぃーくりーまんし",
+      "romaji": "uiikuriimanshi",
+      "english": "short-term let"
+    },
+    {
+      "anchor": "kiwi_fruit",
+      "word": "キーウィ",
+      "reading": "きーうぃ",
+      "romaji": "kiiui",
+      "english": "kiwi fruit"
+    },
+    {
+      "anchor": "seahorse",
+      "word": "タツノオトシゴ",
+      "reading": "たつのおとしご",
+      "romaji": "tatsunootoshigo",
+      "english": "seahorse"
+    },
+    {
+      "anchor": "shampoo",
+      "word": "シャンプー",
+      "reading": "しゃんぷー",
+      "romaji": "shanpuu",
+      "english": "shampoo"
+    },
+    {
+      "anchor": "captain",
+      "word": "キャプテン",
+      "reading": "きゃぷてん",
+      "romaji": "kyaputen",
+      "english": "captain"
+    },
+    {
+      "anchor": "printer",
+      "word": "プリンター",
+      "reading": "ぷりんたー",
+      "romaji": "purintaa",
+      "english": "printer"
+    },
+    {
+      "anchor": "penalty_box",
+      "word": "ス",
+      "reading": "す",
+      "romaji": "su",
+      "english": "penalty box"
+    },
+    {
+      "anchor": "broccoli",
+      "word": "ブロッコリー",
+      "reading": "ぶろっこりー",
+      "romaji": "burokkorii",
+      "english": "broccoli"
+    },
+    {
+      "anchor": "owl",
+      "word": "フクロウ",
+      "reading": "ふくろう",
+      "romaji": "fukurou",
+      "english": "owl"
+    },
+    {
+      "anchor": "to_reverse",
+      "word": "バックする",
+      "reading": "ばっくする",
+      "romaji": "bakkusuru",
+      "english": "to reverse"
+    },
+    {
+      "anchor": "cockroach",
+      "word": "アブラムシ",
+      "reading": "あぶらむし",
+      "romaji": "aburamushi",
+      "english": "cockroach"
+    },
+    {
+      "anchor": "lobster",
+      "word": "ロブスター",
+      "reading": "ろぶすたー",
+      "romaji": "robusutaa",
+      "english": "lobster"
+    },
+    {
+      "anchor": "to_check_in_online",
+      "word": "インをする",
+      "reading": "いんをする",
+      "romaji": "inosuru",
+      "english": "to check in online"
+    },
+    {
+      "anchor": "mineral_water",
+      "word": "ミネラルウォーター",
+      "reading": "みねらるうぉーたー",
+      "romaji": "mineraruuootaa",
+      "english": "mineral water"
+    },
+    {
+      "anchor": "wet_wipes",
+      "word": "ウエットティッシュ",
+      "reading": "うえっとてぃっしゅ",
+      "romaji": "uettoteisshu",
+      "english": "wet wipes"
+    },
+    {
+      "anchor": "roof_rack",
+      "word": "ルーフラック",
+      "reading": "るーふらっく",
+      "romaji": "ruufurakku",
+      "english": "roof rack"
+    },
+    {
+      "anchor": "to_injure_oneself",
+      "word": "けがをする",
+      "reading": "けがをする",
+      "romaji": "kegaosuru",
+      "english": "to injure oneself"
+    },
+    {
+      "anchor": "papaya",
+      "word": "パパイヤ",
+      "reading": "ぱぱいや",
+      "romaji": "papaiya",
+      "english": "papaya"
+    },
+    {
+      "anchor": "chest_of_drawers",
+      "word": "タンス",
+      "reading": "たんす",
+      "romaji": "tansu",
+      "english": "chest of drawers"
+    },
+    {
+      "anchor": "to_dribble",
+      "word": "ドリブルする",
+      "reading": "どりぶるする",
+      "romaji": "doriburusuru",
+      "english": "to dribble"
+    },
+    {
+      "anchor": "jigsaw_puzzle",
+      "word": "ジグゾーパズル",
+      "reading": "じぐぞーぱずる",
+      "romaji": "jiguzoopazuru",
+      "english": "jigsaw puzzle"
+    },
+    {
+      "anchor": "running",
+      "word": "ランニング",
+      "reading": "らんにんぐ",
+      "romaji": "ranningu",
+      "english": "running"
+    },
+    {
+      "anchor": "shuttlecock",
+      "word": "シャトル",
+      "reading": "しゃとる",
+      "romaji": "shatoru",
+      "english": "shuttlecock"
+    },
+    {
+      "anchor": "toad",
+      "word": "ヒキガエル",
+      "reading": "ひきがえる",
+      "romaji": "hikigaeru",
+      "english": "toad"
+    },
+    {
+      "anchor": "you_re_welcome",
+      "word": "いいえどういたし",
+      "reading": "いいえどういたし",
+      "romaji": "iiedouitashi",
+      "english": "You’re welcome."
+    },
+    {
+      "anchor": "asparagus",
+      "word": "アスパラガス",
+      "reading": "あすぱらがす",
+      "romaji": "asuparagasu",
+      "english": "asparagus"
+    },
+    {
+      "anchor": "guy_rope",
+      "word": "テントロープ",
+      "reading": "てんとろーぷ",
+      "romaji": "tentoroopu",
+      "english": "guy rope"
+    },
+    {
+      "anchor": "bee",
+      "word": "ミツバチ",
+      "reading": "みつばち",
+      "romaji": "mitsubachi",
+      "english": "bee"
+    },
+    {
+      "anchor": "to_be_on_medication",
+      "word": "いる",
+      "reading": "いる",
+      "romaji": "iru",
+      "english": "to be on medication"
+    },
+    {
+      "anchor": "chef",
+      "word": "シェフ",
+      "reading": "しぇふ",
+      "romaji": "shiefu",
+      "english": "chef"
+    },
+    {
+      "anchor": "motorhome",
+      "word": "キャンピングカー",
+      "reading": "きゃんぴんぐかー",
+      "romaji": "kyanpingukaa",
+      "english": "motorhome"
+    },
+    {
+      "anchor": "lane",
+      "word": "レーン",
+      "reading": "れーん",
+      "romaji": "reen",
+      "english": "lane"
+    },
+    {
+      "anchor": "hairbrush",
+      "word": "ヘアブラシ",
+      "reading": "へあぶらし",
+      "romaji": "heaburashi",
+      "english": "hairbrush"
+    },
+    {
+      "anchor": "screws",
+      "word": "スクリュー",
+      "reading": "すくりゅー",
+      "romaji": "sukuryuu",
+      "english": "screws"
+    },
+    {
+      "anchor": "scuba_diving",
+      "word": "スキューバダイビン",
+      "reading": "すきゅーばだいびん",
+      "romaji": "sukyuubadaibin",
+      "english": "scuba diving"
+    },
+    {
+      "anchor": "hob",
+      "word": "コンロ",
+      "reading": "こんろ",
+      "romaji": "konro",
+      "english": "hob"
+    },
+    {
+      "anchor": "green",
+      "word": "グリーン",
+      "reading": "ぐりーん",
+      "romaji": "guriin",
+      "english": "green"
+    },
+    {
+      "anchor": "danish_pastry",
+      "word": "リー",
+      "reading": "りー",
+      "romaji": "rii",
+      "english": "Danish pastry"
+    },
+    {
+      "anchor": "peony",
+      "word": "ボタン",
+      "reading": "ぼたん",
+      "romaji": "botan",
+      "english": "peony"
+    },
+    {
+      "anchor": "traffic_cone",
+      "word": "ロードコーン",
+      "reading": "ろーどこーん",
+      "romaji": "roodokoon",
+      "english": "traffic cone"
+    },
+    {
+      "anchor": "grandson",
+      "word": "ん",
+      "reading": "ん",
+      "romaji": "n",
+      "english": "grandson"
+    },
+    {
+      "anchor": "basket",
+      "word": "かご",
+      "reading": "かご",
+      "romaji": "kago",
+      "english": "basket"
+    },
+    {
+      "anchor": "locker",
+      "word": "ロッカー",
+      "reading": "ろっかー",
+      "romaji": "rokkaa",
+      "english": "locker"
+    },
+    {
+      "anchor": "drone",
+      "word": "ドローン",
+      "reading": "どろーん",
+      "romaji": "doroon",
+      "english": "drone"
+    },
+    {
+      "anchor": "leek",
+      "word": "リーキー",
+      "reading": "りーきー",
+      "romaji": "riikii",
+      "english": "leek"
+    },
+    {
+      "anchor": "bar",
+      "word": "バー",
+      "reading": "ばー",
+      "romaji": "baa",
+      "english": "bar"
+    },
+    {
+      "anchor": "minibus",
+      "word": "マイクロバス",
+      "reading": "まいくろばす",
+      "romaji": "maikurobasu",
+      "english": "minibus"
+    },
+    {
+      "anchor": "leopard",
+      "word": "ヒョウ",
+      "reading": "ひょう",
+      "romaji": "hyou",
+      "english": "leopard"
+    },
+    {
+      "anchor": "snowboard",
+      "word": "スノーボード",
+      "reading": "すのーぼーど",
+      "romaji": "sunooboodo",
+      "english": "snowboard"
+    },
+    {
+      "anchor": "april_fool_s_day",
+      "word": "エイプリルフール",
+      "reading": "えいぷりるふーる",
+      "romaji": "eipurirufuuru",
+      "english": "April Fool’s Day"
+    },
+    {
+      "anchor": "chin",
+      "word": "あご",
+      "reading": "あご",
+      "romaji": "ago",
+      "english": "chin"
+    },
+    {
+      "anchor": "coach",
+      "word": "コーチ",
+      "reading": "こーち",
+      "romaji": "koochi",
+      "english": "coach"
+    },
+    {
+      "anchor": "swallow",
+      "word": "ツバメ",
+      "reading": "つばめ",
+      "romaji": "tsubame",
+      "english": "swallow"
+    },
+    {
+      "anchor": "centipede",
+      "word": "ムカデ",
+      "reading": "むかで",
+      "romaji": "mukade",
+      "english": "centipede"
+    },
+    {
+      "anchor": "shaving_foam",
+      "word": "ム",
+      "reading": "む",
+      "romaji": "mu",
+      "english": "shaving foam"
+    },
+    {
+      "anchor": "tortoise",
+      "word": "カメ",
+      "reading": "かめ",
+      "romaji": "kame",
+      "english": "tortoise"
+    },
+    {
+      "anchor": "ice_skating",
+      "word": "アイススケート",
+      "reading": "あいすすけーと",
+      "romaji": "aisusukeeto",
+      "english": "ice skating"
+    },
+    {
+      "anchor": "cousin",
+      "word": "いとこ",
+      "reading": "いとこ",
+      "romaji": "itoko",
+      "english": "cousin"
+    },
+    {
+      "anchor": "jogging_bottoms",
+      "word": "ジョギングパンツ",
+      "reading": "じょぎんぐぱんつ",
+      "romaji": "jogingupantsu",
+      "english": "jogging bottoms"
+    },
+    {
+      "anchor": "wheat_noodles",
+      "word": "うどん",
+      "reading": "うどん",
+      "romaji": "udon",
+      "english": "wheat noodles"
+    },
+    {
+      "anchor": "flat_tyre",
+      "word": "パンクしたタイヤ",
+      "reading": "ぱんくしたたいや",
+      "romaji": "pankushitataiya",
+      "english": "flat tyre"
+    },
+    {
+      "anchor": "race",
+      "word": "レース",
+      "reading": "れーす",
+      "romaji": "reesu",
+      "english": "race"
+    },
+    {
+      "anchor": "rock",
+      "word": "ロック",
+      "reading": "ろっく",
+      "romaji": "rokku",
+      "english": "rock"
+    },
+    {
+      "anchor": "rugby",
+      "word": "ラグビー",
+      "reading": "らぐびー",
+      "romaji": "ragubii",
+      "english": "rugby"
+    },
+    {
+      "anchor": "basketball_shoes",
+      "word": "バスケットシューズ",
+      "reading": "ばすけっとしゅーず",
+      "romaji": "basukettoshuuzu",
+      "english": "basketball shoes"
+    },
+    {
+      "anchor": "ignition",
+      "word": "イグニッション",
+      "reading": "いぐにっしょん",
+      "romaji": "igunisshon",
+      "english": "ignition"
+    },
+    {
+      "anchor": "hello",
+      "word": "こんにちは",
+      "reading": "こんにちは",
+      "romaji": "konnichiha",
+      "english": "Hello."
+    },
+    {
+      "anchor": "cricket",
+      "word": "クリケット",
+      "reading": "くりけっと",
+      "romaji": "kuriketto",
+      "english": "cricket"
+    },
+    {
+      "anchor": "motorbike",
+      "word": "オートバイ",
+      "reading": "おーとばい",
+      "romaji": "ootobai",
+      "english": "motorbike"
+    },
+    {
+      "anchor": "tee",
+      "word": "ティー",
+      "reading": "てぃー",
+      "romaji": "teii",
+      "english": "tee"
+    },
+    {
+      "anchor": "windsurfing",
+      "word": "ウィンドサーフィン",
+      "reading": "うぃんどさーふぃん",
+      "romaji": "uindosaafuin",
+      "english": "windsurfing"
+    },
+    {
+      "anchor": "broom",
+      "word": "エニシダ",
+      "reading": "えにしだ",
+      "romaji": "enishida",
+      "english": "broom"
+    },
+    {
+      "anchor": "tube",
+      "word": "チューブ",
+      "reading": "ちゅーぶ",
+      "romaji": "chuubu",
+      "english": "tube"
+    },
+    {
+      "anchor": "luggage_locker",
+      "word": "コインロッカー",
+      "reading": "こいんろっかー",
+      "romaji": "koinrokkaa",
+      "english": "luggage locker"
+    },
+    {
+      "anchor": "tray_table",
+      "word": "テーブル",
+      "reading": "てーぶる",
+      "romaji": "teeburu",
+      "english": "tray table"
+    },
+    {
+      "anchor": "door",
+      "word": "ドア",
+      "reading": "どあ",
+      "romaji": "doa",
+      "english": "door"
+    },
+    {
+      "anchor": "staff",
+      "word": "スタッフ",
+      "reading": "すたっふ",
+      "romaji": "sutaffu",
+      "english": "staff"
+    },
+    {
+      "anchor": "spatula",
+      "word": "へら",
+      "reading": "へら",
+      "romaji": "hera",
+      "english": "spatula"
+    },
+    {
+      "anchor": "claw",
+      "word": "つめ",
+      "reading": "つめ",
+      "romaji": "tsume",
+      "english": "claw"
+    },
+    {
+      "anchor": "sticky_tape",
+      "word": "セロテープ",
+      "reading": "せろてーぷ",
+      "romaji": "seroteepu",
+      "english": "sticky tape"
+    },
+    {
+      "anchor": "morning_sickness",
+      "word": "つわり",
+      "reading": "つわり",
+      "romaji": "tsuwari",
+      "english": "morning sickness"
+    },
+    {
+      "anchor": "reindeer",
+      "word": "トナカイ",
+      "reading": "となかい",
+      "romaji": "tonakai",
+      "english": "reindeer"
+    },
+    {
+      "anchor": "inflatable_dinghy",
+      "word": "ミニボート",
+      "reading": "みにぼーと",
+      "romaji": "minibooto",
+      "english": "inflatable dinghy"
+    },
+    {
+      "anchor": "i_have_____children",
+      "word": "す",
+      "reading": "す",
+      "romaji": "su",
+      "english": "I have ... children."
+    },
+    {
+      "anchor": "aubergine",
+      "word": "ナス",
+      "reading": "なす",
+      "romaji": "nasu",
+      "english": "aubergine"
+    },
+    {
+      "anchor": "jewellery",
+      "word": "アクセサリー",
+      "reading": "あくせさりー",
+      "romaji": "akusesarii",
+      "english": "jewellery"
+    },
+    {
+      "anchor": "denim",
+      "word": "デニム",
+      "reading": "でにむ",
+      "romaji": "denimu",
+      "english": "denim"
+    },
+    {
+      "anchor": "dolphin",
+      "word": "イルカ",
+      "reading": "いるか",
+      "romaji": "iruka",
+      "english": "dolphin"
+    },
+    {
+      "anchor": "mr_mrs_miss_ms",
+      "word": "さん",
+      "reading": "さん",
+      "romaji": "san",
+      "english": "Mr/Mrs/Miss/Ms"
+    },
+    {
+      "anchor": "tie",
+      "word": "ネクタイ",
+      "reading": "ねくたい",
+      "romaji": "nekutai",
+      "english": "tie"
+    },
+    {
+      "anchor": "cello",
+      "word": "チェロ",
+      "reading": "ちぇろ",
+      "romaji": "chiero",
+      "english": "cello"
+    },
+    {
+      "anchor": "hairdryer",
+      "word": "ドライヤー",
+      "reading": "どらいやー",
+      "romaji": "doraiyaa",
+      "english": "hairdryer"
+    },
+    {
+      "anchor": "dashboard",
+      "word": "ダッシュボード",
+      "reading": "だっしゅぼーど",
+      "romaji": "dasshuboodo",
+      "english": "dashboard"
+    },
+    {
+      "anchor": "good_evening",
+      "word": "こんばんは",
+      "reading": "こんばんは",
+      "romaji": "konbanha",
+      "english": "Good evening."
+    },
+    {
+      "anchor": "groundsheet",
+      "word": "グランドシート",
+      "reading": "ぐらんどしーと",
+      "romaji": "gurandoshiito",
+      "english": "groundsheet"
+    },
+    {
+      "anchor": "ball_boy_girl",
+      "word": "ール",
+      "reading": "ーる",
+      "romaji": "ru",
+      "english": "ball boy/girl"
+    },
+    {
+      "anchor": "not_bad__thanks",
+      "word": "ありがとうまあま",
+      "reading": "ありがとうまあま",
+      "romaji": "arigatoumaama",
+      "english": "Not bad, thanks."
+    },
+    {
+      "anchor": "heater",
+      "word": "ヒーター",
+      "reading": "ひーたー",
+      "romaji": "hiitaa",
+      "english": "heater"
+    },
+    {
+      "anchor": "shower_gel",
+      "word": "シャワージェル",
+      "reading": "しゃわーじぇる",
+      "romaji": "shawaajieru",
+      "english": "shower gel"
+    },
+    {
+      "anchor": "pet_shop",
+      "word": "ペットショップ",
+      "reading": "ぺっとしょっぷ",
+      "romaji": "pettoshoppu",
+      "english": "pet shop"
+    },
+    {
+      "anchor": "pancakes",
+      "word": "ホットケーキ",
+      "reading": "ほっとけーき",
+      "romaji": "hottokeeki",
+      "english": "pancakes"
+    },
+    {
+      "anchor": "tip",
+      "word": "チップ",
+      "reading": "ちっぷ",
+      "romaji": "chippu",
+      "english": "tip"
+    },
+    {
+      "anchor": "passport",
+      "word": "パスポート",
+      "reading": "ぱすぽーと",
+      "romaji": "pasupooto",
+      "english": "passport"
+    },
+    {
+      "anchor": "splinter",
+      "word": "とげ",
+      "reading": "とげ",
+      "romaji": "toge",
+      "english": "splinter"
+    },
+    {
+      "anchor": "handbrake",
+      "word": "サイドブレーキ",
+      "reading": "さいどぶれーき",
+      "romaji": "saidobureeki",
+      "english": "handbrake"
+    },
+    {
+      "anchor": "email",
+      "word": "メール",
+      "reading": "めーる",
+      "romaji": "meeru",
+      "english": "email"
+    },
+    {
+      "anchor": "brioche",
+      "word": "ブリオッシュ",
+      "reading": "ぶりおっしゅ",
+      "romaji": "buriosshu",
+      "english": "brioche"
+    },
+    {
+      "anchor": "basketball_game",
+      "word": "バスケットボール",
+      "reading": "ばすけっとぼーる",
+      "romaji": "basukettobooru",
+      "english": "basketball game"
+    },
+    {
+      "anchor": "mechanical_pencil",
+      "word": "シャープペン",
+      "reading": "しゃーぷぺん",
+      "romaji": "shaapupen",
+      "english": "mechanical pencil"
+    },
+    {
+      "anchor": "room_service",
+      "word": "ルームサービス",
+      "reading": "るーむさーびす",
+      "romaji": "ruumusaabisu",
+      "english": "room service"
+    },
+    {
+      "anchor": "japanese_teapot",
+      "word": "きゅうす",
+      "reading": "きゅうす",
+      "romaji": "kyuusu",
+      "english": "Japanese teapot"
+    },
+    {
+      "anchor": "beetle",
+      "word": "カブトムシ",
+      "reading": "かぶとむし",
+      "romaji": "kabutomushi",
+      "english": "beetle"
+    },
+    {
+      "anchor": "supermarket",
+      "word": "スーパー",
+      "reading": "すーぱー",
+      "romaji": "suupaa",
+      "english": "supermarket"
+    },
+    {
+      "anchor": "chiropractic",
+      "word": "カイロプラクティック",
+      "reading": "かいろぷらくてぃっく",
+      "romaji": "kairopurakuteikku",
+      "english": "chiropractic"
+    },
+    {
+      "anchor": "japanese_fishcake",
+      "word": "かまぼこ",
+      "reading": "かまぼこ",
+      "romaji": "kamaboko",
+      "english": "Japanese fishcake"
+    },
+    {
+      "anchor": "harp",
+      "word": "ハープ",
+      "reading": "はーぷ",
+      "romaji": "haapu",
+      "english": "harp"
+    },
+    {
+      "anchor": "b_ru_o_uketoru",
+      "word": "サッカー",
+      "reading": "さっかー",
+      "romaji": "sakkaa",
+      "english": "bōru o uketoru"
+    },
+    {
+      "anchor": "ankle",
+      "word": "くるぶし",
+      "reading": "くるぶし",
+      "romaji": "kurubushi",
+      "english": "ankle"
+    },
+    {
+      "anchor": "brake",
+      "word": "ブレーキ",
+      "reading": "ぶれーき",
+      "romaji": "bureeki",
+      "english": "brake"
+    },
+    {
+      "anchor": "uchi_buro",
+      "word": "キャンプ",
+      "reading": "きゃんぷ",
+      "romaji": "kyanpu",
+      "english": "uchi-buro"
+    },
+    {
+      "anchor": "doughnut",
+      "word": "ドーナツ",
+      "reading": "どーなつ",
+      "romaji": "doonatsu",
+      "english": "doughnut"
+    },
+    {
+      "anchor": "sandals",
+      "word": "サンダル",
+      "reading": "さんだる",
+      "romaji": "sandaru",
+      "english": "sandals"
+    },
+    {
+      "anchor": "lead",
+      "word": "リード",
+      "reading": "りーど",
+      "romaji": "riido",
+      "english": "lead"
+    },
+    {
+      "anchor": "slippers",
+      "word": "スリッパ",
+      "reading": "すりっぱ",
+      "romaji": "surippa",
+      "english": "slippers"
+    },
+    {
+      "anchor": "to_punch",
+      "word": "なぐる",
+      "reading": "なぐる",
+      "romaji": "naguru",
+      "english": "to punch"
+    },
+    {
+      "anchor": "diver",
+      "word": "ダイバー",
+      "reading": "だいばー",
+      "romaji": "daibaa",
+      "english": "diver"
+    },
+    {
+      "anchor": "litter_tray",
+      "word": "トイレトレー",
+      "reading": "といれとれー",
+      "romaji": "toiretoree",
+      "english": "litter tray"
+    },
+    {
+      "anchor": "onion",
+      "word": "タマネギ",
+      "reading": "たまねぎ",
+      "romaji": "tamanegi",
+      "english": "onion"
+    },
+    {
+      "anchor": "parking_meter",
+      "word": "パーキングメーター",
+      "reading": "ぱーきんぐめーたー",
+      "romaji": "paakingumeetaa",
+      "english": "parking meter"
+    },
+    {
+      "anchor": "hutch",
+      "word": "ケージ",
+      "reading": "けーじ",
+      "romaji": "keeji",
+      "english": "hutch"
+    },
+    {
+      "anchor": "sink",
+      "word": "シンク",
+      "reading": "しんく",
+      "romaji": "shinku",
+      "english": "sink"
+    },
+    {
+      "anchor": "starfish",
+      "word": "ヒトデ",
+      "reading": "ひとで",
+      "romaji": "hitode",
+      "english": "starfish"
+    },
+    {
+      "anchor": "coffee_table",
+      "word": "コーヒーテーブル",
+      "reading": "こーひーてーぶる",
+      "romaji": "koohiiteeburu",
+      "english": "coffee table"
+    },
+    {
+      "anchor": "surfboard",
+      "word": "サーフボード",
+      "reading": "さーふぼーど",
+      "romaji": "saafuboodo",
+      "english": "surfboard"
+    },
+    {
+      "anchor": "escalator",
+      "word": "エスカレーター",
+      "reading": "えすかれーたー",
+      "romaji": "esukareetaa",
+      "english": "escalator"
+    },
+    {
+      "anchor": "football_match",
+      "word": "サッカー",
+      "reading": "さっかー",
+      "romaji": "sakkaa",
+      "english": "football match"
+    },
+    {
+      "anchor": "sieve",
+      "word": "ざる",
+      "reading": "ざる",
+      "romaji": "zaru",
+      "english": "sieve"
+    },
+    {
+      "anchor": "herbs",
+      "word": "ハーブ",
+      "reading": "はーぶ",
+      "romaji": "haabu",
+      "english": "herbs"
+    },
+    {
+      "anchor": "rotor",
+      "word": "ローター",
+      "reading": "ろーたー",
+      "romaji": "rootaa",
+      "english": "rotor"
+    },
+    {
+      "anchor": "to_play_basketball",
+      "word": "バスケットをする",
+      "reading": "ばすけっとをする",
+      "romaji": "basukettoosuru",
+      "english": "to play basketball"
+    },
+    {
+      "anchor": "american_football",
+      "word": "アメフト",
+      "reading": "あめふと",
+      "romaji": "amefuto",
+      "english": "American football"
+    },
+    {
+      "anchor": "slam_dunk",
+      "word": "スラムダンク",
+      "reading": "すらむだんく",
+      "romaji": "suramudanku",
+      "english": "slam dunk"
+    },
+    {
+      "anchor": "cheek",
+      "word": "ほお",
+      "reading": "ほお",
+      "romaji": "hoo",
+      "english": "cheek"
+    },
+    {
+      "anchor": "are",
+      "word": "いですか",
+      "reading": "いですか",
+      "romaji": "idesuka",
+      "english": "are?"
+    },
+    {
+      "anchor": "highchair",
+      "word": "ハイチェア",
+      "reading": "はいちぇあ",
+      "romaji": "haichiea",
+      "english": "highchair"
+    },
+    {
+      "anchor": "fut_eki",
+      "word": "タクシー",
+      "reading": "たくしー",
+      "romaji": "takushii",
+      "english": "futōeki"
+    },
+    {
+      "anchor": "butter",
+      "word": "バター",
+      "reading": "ばたー",
+      "romaji": "bataa",
+      "english": "butter"
+    },
+    {
+      "anchor": "buttons",
+      "word": "ボタン",
+      "reading": "ぼたん",
+      "romaji": "botan",
+      "english": "buttons"
+    },
+    {
+      "anchor": "tournament",
+      "word": "トーナメント",
+      "reading": "とーなめんと",
+      "romaji": "toonamento",
+      "english": "tournament"
+    },
+    {
+      "anchor": "pizza",
+      "word": "ピザ",
+      "reading": "ぴざ",
+      "romaji": "piza",
+      "english": "pizza"
+    },
+    {
+      "anchor": "front_crawl",
+      "word": "クロール",
+      "reading": "くろーる",
+      "romaji": "kurooru",
+      "english": "front crawl"
+    },
+    {
+      "anchor": "mozzarella",
+      "word": "モツァレラ",
+      "reading": "もつぁれら",
+      "romaji": "motsuarera",
+      "english": "mozzarella"
+    },
+    {
+      "anchor": "good_morning",
+      "word": "す",
+      "reading": "す",
+      "romaji": "su",
+      "english": "Good morning."
+    },
+    {
+      "anchor": "sailing_boat",
+      "word": "ヨット",
+      "reading": "よっと",
+      "romaji": "yotto",
+      "english": "sailing boat"
+    },
+    {
+      "anchor": "boot",
+      "word": "トランク",
+      "reading": "とらんく",
+      "romaji": "toranku",
+      "english": "boot"
+    },
+    {
+      "anchor": "fine__thanks",
+      "word": "す",
+      "reading": "す",
+      "romaji": "su",
+      "english": "Fine, thanks."
+    },
+    {
+      "anchor": "gaido_bukku",
+      "word": "エンターテイメント",
+      "reading": "えんたーていめんと",
+      "romaji": "entaateimento",
+      "english": "gaido-bukku"
+    },
+    {
+      "anchor": "volleyball",
+      "word": "バレーボール",
+      "reading": "ばれーぼーる",
+      "romaji": "bareebooru",
+      "english": "volleyball"
+    },
+    {
+      "anchor": "starting_blocks",
+      "word": "スターティングブロ",
+      "reading": "すたーてぃんぐぶろ",
+      "romaji": "sutaateinguburo",
+      "english": "starting blocks"
+    },
+    {
+      "anchor": "sd_card",
+      "word": "カード",
+      "reading": "かーど",
+      "romaji": "kaado",
+      "english": "SD card"
+    },
+    {
+      "anchor": "fries",
+      "word": "フレンチフライ",
+      "reading": "ふれんちふらい",
+      "romaji": "furenchifurai",
+      "english": "fries"
+    },
+    {
+      "anchor": "mop",
+      "word": "モップ",
+      "reading": "もっぷ",
+      "romaji": "moppu",
+      "english": "mop"
+    },
+    {
+      "anchor": "bonnet",
+      "word": "ボンネット",
+      "reading": "ぼんねっと",
+      "romaji": "bonnetto",
+      "english": "bonnet"
+    },
+    {
+      "anchor": "online_banking",
+      "word": "キング",
+      "reading": "きんぐ",
+      "romaji": "kingu",
+      "english": "online banking"
+    },
+    {
+      "anchor": "frame",
+      "word": "フレーム",
+      "reading": "ふれーむ",
+      "romaji": "fureemu",
+      "english": "frame"
+    },
+    {
+      "anchor": "valentine_s_day",
+      "word": "バレンタインデー",
+      "reading": "ばれんたいんでー",
+      "romaji": "barentaindee",
+      "english": "Valentine’s Day"
+    },
+    {
+      "anchor": "eagle",
+      "word": "ワシ",
+      "reading": "わし",
+      "romaji": "washi",
+      "english": "eagle"
+    },
+    {
+      "anchor": "heated_table",
+      "word": "こたつ",
+      "reading": "こたつ",
+      "romaji": "kotatsu",
+      "english": "heated table"
+    },
+    {
+      "anchor": "goalkeeper_s_gloves",
+      "word": "キーパーグローブ",
+      "reading": "きーぱーぐろーぶ",
+      "romaji": "kiipaaguroobu",
+      "english": "goalkeeper’s gloves"
+    },
+    {
+      "anchor": "scarf",
+      "word": "マフラー",
+      "reading": "まふらー",
+      "romaji": "mafuraa",
+      "english": "scarf"
+    },
+    {
+      "anchor": "deer",
+      "word": "シカ",
+      "reading": "しか",
+      "romaji": "shika",
+      "english": "deer"
+    },
+    {
+      "anchor": "golf_club",
+      "word": "ゴルフクラブ",
+      "reading": "ごるふくらぶ",
+      "romaji": "gorufukurabu",
+      "english": "golf club"
+    },
+    {
+      "anchor": "camera_lens",
+      "word": "カメラレンズ",
+      "reading": "かめられんず",
+      "romaji": "kamerarenzu",
+      "english": "camera lens"
+    },
+    {
+      "anchor": "sake_cup_and_flask",
+      "word": "おちょこととっくり",
+      "reading": "おちょこととっくり",
+      "romaji": "ochokototokkuri",
+      "english": "sake cup and flask"
+    },
+    {
+      "anchor": "crossbar",
+      "word": "トップチューブ",
+      "reading": "とっぷちゅーぶ",
+      "romaji": "toppuchuubu",
+      "english": "crossbar"
+    },
+    {
+      "anchor": "change",
+      "word": "おつり",
+      "reading": "おつり",
+      "romaji": "otsuri",
+      "english": "change"
+    },
+    {
+      "anchor": "mince",
+      "word": "ミンチ",
+      "reading": "みんち",
+      "romaji": "minchi",
+      "english": "mince"
+    },
+    {
+      "anchor": "partner",
+      "word": "パートナー",
+      "reading": "ぱーとなー",
+      "romaji": "paatonaa",
+      "english": "partner"
+    },
+    {
+      "anchor": "jumper",
+      "word": "セーター",
+      "reading": "せーたー",
+      "romaji": "seetaa",
+      "english": "jumper"
+    },
+    {
+      "anchor": "violin",
+      "word": "バイオリン",
+      "reading": "ばいおりん",
+      "romaji": "baiorin",
+      "english": "violin"
+    },
+    {
+      "anchor": "i_work_part__full_time",
+      "word": "いています",
+      "reading": "いています",
+      "romaji": "iteimasu",
+      "english": "I work part-/full-time."
+    },
+    {
+      "anchor": "party",
+      "word": "パーティー",
+      "reading": "ぱーてぃー",
+      "romaji": "paateii",
+      "english": "party"
+    },
+    {
+      "anchor": "baseball_mitt",
+      "word": "グローブ",
+      "reading": "ぐろーぶ",
+      "romaji": "guroobu",
+      "english": "baseball mitt"
+    },
+    {
+      "anchor": "garlic",
+      "word": "ニンニク",
+      "reading": "にんにく",
+      "romaji": "ninniku",
+      "english": "garlic"
+    },
+    {
+      "anchor": "glove_compartment",
+      "word": "グローブボックス",
+      "reading": "ぐろーぶぼっくす",
+      "romaji": "guroobubokkusu",
+      "english": "glove compartment"
+    },
+    {
+      "anchor": "wing",
+      "word": "フェンダー",
+      "reading": "ふぇんだー",
+      "romaji": "fuendaa",
+      "english": "wing"
+    },
+    {
+      "anchor": "murrelet",
+      "word": "ウミスズメ",
+      "reading": "うみすずめ",
+      "romaji": "umisuzume",
+      "english": "murrelet"
+    },
+    {
+      "anchor": "gangway",
+      "word": "タラップ",
+      "reading": "たらっぷ",
+      "romaji": "tarappu",
+      "english": "gangway"
+    },
+    {
+      "anchor": "drive_thru",
+      "word": "ドライブスルー",
+      "reading": "どらいぶするー",
+      "romaji": "doraibusuruu",
+      "english": "drive-thru"
+    },
+    {
+      "anchor": "eyelid",
+      "word": "まぶた",
+      "reading": "まぶた",
+      "romaji": "mabuta",
+      "english": "eyelid"
+    },
+    {
+      "anchor": "walking_poles",
+      "word": "トレッキングポール",
+      "reading": "とれっきんぐぽーる",
+      "romaji": "torekkingupooru",
+      "english": "walking poles"
+    },
+    {
+      "anchor": "bison",
+      "word": "バイソン",
+      "reading": "ばいそん",
+      "romaji": "baison",
+      "english": "bison"
+    },
+    {
+      "anchor": "to_serve",
+      "word": "サーブする",
+      "reading": "さーぶする",
+      "romaji": "saabusuru",
+      "english": "to serve"
+    },
+    {
+      "anchor": "fitness_class",
+      "word": "フィットネスクラブ",
+      "reading": "ふぃっとねすくらぶ",
+      "romaji": "fuittonesukurabu",
+      "english": "fitness class"
+    },
+    {
+      "anchor": "front_light",
+      "word": "ヘッドランプ",
+      "reading": "へっどらんぷ",
+      "romaji": "heddoranpu",
+      "english": "front light"
+    },
+    {
+      "anchor": "pet_food",
+      "word": "ペットフード",
+      "reading": "ぺっとふーど",
+      "romaji": "pettofuudo",
+      "english": "pet food"
+    },
+    {
+      "anchor": "to_type",
+      "word": "タイプする",
+      "reading": "たいぷする",
+      "romaji": "taipusuru",
+      "english": "to type"
+    },
+    {
+      "anchor": "sea_urchin",
+      "word": "ウニ",
+      "reading": "うに",
+      "romaji": "uni",
+      "english": "sea urchin"
+    },
+    {
+      "anchor": "cherry",
+      "word": "チェリー",
+      "reading": "ちぇりー",
+      "romaji": "chierii",
+      "english": "cherry"
+    },
+    {
+      "anchor": "nappy",
+      "word": "おむつ",
+      "reading": "おむつ",
+      "romaji": "omutsu",
+      "english": "nappy"
+    },
+    {
+      "anchor": "cruise_control",
+      "word": "ル",
+      "reading": "る",
+      "romaji": "ru",
+      "english": "cruise control"
+    },
+    {
+      "anchor": "wolf",
+      "word": "オオカミ",
+      "reading": "おおかみ",
+      "romaji": "ookami",
+      "english": "wolf"
+    },
+    {
+      "anchor": "plaster_cast",
+      "word": "ギプス",
+      "reading": "ぎぷす",
+      "romaji": "gipusu",
+      "english": "plaster cast"
+    },
+    {
+      "anchor": "kick_off",
+      "word": "キックオフ",
+      "reading": "きっくおふ",
+      "romaji": "kikkuofu",
+      "english": "kick-off"
+    },
+    {
+      "anchor": "to_skype",
+      "word": "スカイプをする",
+      "reading": "すかいぷをする",
+      "romaji": "sukaipuosuru",
+      "english": "to Skype®"
+    },
+    {
+      "anchor": "is_it_going_to_rain",
+      "word": "か",
+      "reading": "か",
+      "romaji": "ka",
+      "english": "Is it going to rain?"
+    },
+    {
+      "anchor": "squash",
+      "word": "スカッシュ",
+      "reading": "すかっしゅ",
+      "romaji": "sukasshu",
+      "english": "squash"
+    },
+    {
+      "anchor": "cot",
+      "word": "ベビーベッド",
+      "reading": "べびーべっど",
+      "romaji": "bebiibeddo",
+      "english": "cot"
+    },
+    {
+      "anchor": "thermostat",
+      "word": "サーモスタット",
+      "reading": "さーもすたっと",
+      "romaji": "saamosutatto",
+      "english": "thermostat"
+    },
+    {
+      "anchor": "shorts",
+      "word": "ショーツ",
+      "reading": "しょーつ",
+      "romaji": "shootsu",
+      "english": "shorts"
+    },
+    {
+      "anchor": "sticky_rice_cake",
+      "word": "おもち",
+      "reading": "おもち",
+      "romaji": "omochi",
+      "english": "sticky rice cake"
+    },
+    {
+      "anchor": "adzuki_bean_bun",
+      "word": "アンパン",
+      "reading": "あんぱん",
+      "romaji": "anpan",
+      "english": "adzuki bean bun"
+    },
+    {
+      "anchor": "icon",
+      "word": "アイコン",
+      "reading": "あいこん",
+      "romaji": "aikon",
+      "english": "icon"
+    },
+    {
+      "anchor": "esu_dii_k_do",
+      "word": "ゲーム",
+      "reading": "げーむ",
+      "romaji": "geemu",
+      "english": "esu-dii kādo"
+    },
+    {
+      "anchor": "flip_flops",
+      "word": "ビーチサンダル",
+      "reading": "びーちさんだる",
+      "romaji": "biichisandaru",
+      "english": "flip-flops"
+    },
+    {
+      "anchor": "tail",
+      "word": "しっぽ",
+      "reading": "しっぽ",
+      "romaji": "shippo",
+      "english": "tail"
+    },
+    {
+      "anchor": "white_coffee",
+      "word": "カフェオーレ",
+      "reading": "かふぇおーれ",
+      "romaji": "kafueoore",
+      "english": "white coffee"
+    },
+    {
+      "anchor": "yacht",
+      "word": "ヨット",
+      "reading": "よっと",
+      "romaji": "yotto",
+      "english": "yacht"
+    },
+    {
+      "anchor": "coffee",
+      "word": "コーヒー",
+      "reading": "こーひー",
+      "romaji": "koohii",
+      "english": "coffee"
+    },
+    {
+      "anchor": "power_pack",
+      "word": "モバイルパワーパッ",
+      "reading": "もばいるぱわーぱっ",
+      "romaji": "mobairupawaapa",
+      "english": "power pack"
+    },
+    {
+      "anchor": "camel",
+      "word": "ラクダ",
+      "reading": "らくだ",
+      "romaji": "rakuda",
+      "english": "camel"
+    },
+    {
+      "anchor": "guinea_pig",
+      "word": "モルモット",
+      "reading": "もるもっと",
+      "romaji": "morumotto",
+      "english": "guinea pig"
+    },
+    {
+      "anchor": "to_spay_neuter",
+      "word": "する",
+      "reading": "する",
+      "romaji": "suru",
+      "english": "to spay/neuter"
+    },
+    {
+      "anchor": "paper_clip",
+      "word": "ゼムクリップ",
+      "reading": "ぜむくりっぷ",
+      "romaji": "zemukurippu",
+      "english": "paper clip"
+    },
+    {
+      "anchor": "gecko",
+      "word": "ヤモリ",
+      "reading": "やもり",
+      "romaji": "yamori",
+      "english": "gecko"
+    },
+    {
+      "anchor": "piano",
+      "word": "ピアノ",
+      "reading": "ぴあの",
+      "romaji": "piano",
+      "english": "piano"
+    },
+    {
+      "anchor": "avalanche",
+      "word": "なだれ",
+      "reading": "なだれ",
+      "romaji": "nadare",
+      "english": "avalanche"
+    },
+    {
+      "anchor": "shiitake_mushrooms",
+      "word": "しいたけ",
+      "reading": "しいたけ",
+      "romaji": "shiitake",
+      "english": "shiitake mushrooms"
+    },
+    {
+      "anchor": "ladle",
+      "word": "おたま",
+      "reading": "おたま",
+      "romaji": "otama",
+      "english": "ladle"
+    },
+    {
+      "anchor": "nails",
+      "word": "くぎ",
+      "reading": "くぎ",
+      "romaji": "kugi",
+      "english": "nails"
+    },
+    {
+      "anchor": "violet",
+      "word": "スミレ",
+      "reading": "すみれ",
+      "romaji": "sumire",
+      "english": "violet"
+    },
+    {
+      "anchor": "teammate",
+      "word": "チームメート",
+      "reading": "ちーむめーと",
+      "romaji": "chiimumeeto",
+      "english": "teammate"
+    },
+    {
+      "anchor": "accelerator",
+      "word": "アクセル",
+      "reading": "あくせる",
+      "romaji": "akuseru",
+      "english": "accelerator"
+    },
+    {
+      "anchor": "wing_mirror",
+      "word": "サイドミラー",
+      "reading": "さいどみらー",
+      "romaji": "saidomiraa",
+      "english": "wing mirror"
+    },
+    {
+      "anchor": "jellyfish",
+      "word": "クラゲ",
+      "reading": "くらげ",
+      "romaji": "kurage",
+      "english": "jellyfish"
+    },
+    {
+      "anchor": "ski_helmet",
+      "word": "スキーヘルメット",
+      "reading": "すきーへるめっと",
+      "romaji": "sukiiherumetto",
+      "english": "ski helmet"
+    },
+    {
+      "anchor": "piste",
+      "word": "ピスト",
+      "reading": "ぴすと",
+      "romaji": "pisuto",
+      "english": "piste"
+    },
+    {
+      "anchor": "batter",
+      "word": "バッター",
+      "reading": "ばったー",
+      "romaji": "battaa",
+      "english": "batter"
+    },
+    {
+      "anchor": "waiter_waitress",
+      "word": "トレス",
+      "reading": "とれす",
+      "romaji": "toresu",
+      "english": "waiter/waitress"
+    },
+    {
+      "anchor": "saddle",
+      "word": "サドル",
+      "reading": "さどる",
+      "romaji": "sadoru",
+      "english": "saddle"
+    },
+    {
+      "anchor": "popcorn",
+      "word": "ポップコーン",
+      "reading": "ぽっぷこーん",
+      "romaji": "poppukoon",
+      "english": "popcorn"
+    },
+    {
+      "anchor": "changing_bag",
+      "word": "ベビーバッグ",
+      "reading": "べびーばっぐ",
+      "romaji": "bebiibaggu",
+      "english": "changing bag"
+    },
+    {
+      "anchor": "shiso",
+      "word": "しそ",
+      "reading": "しそ",
+      "romaji": "shiso",
+      "english": "shiso"
+    },
+    {
+      "anchor": "steak",
+      "word": "ステーキ",
+      "reading": "すてーき",
+      "romaji": "suteeki",
+      "english": "steak"
+    },
+    {
+      "anchor": "orange",
+      "word": "オレンジ",
+      "reading": "おれんじ",
+      "romaji": "orenji",
+      "english": "orange"
+    },
+    {
+      "anchor": "breaded_pork_cutlet",
+      "word": "トンカツ",
+      "reading": "とんかつ",
+      "romaji": "tonkatsu",
+      "english": "breaded pork cutlet"
+    },
+    {
+      "anchor": "chess",
+      "word": "チェス",
+      "reading": "ちぇす",
+      "romaji": "chiesu",
+      "english": "chess"
+    },
+    {
+      "anchor": "tights",
+      "word": "タイツ",
+      "reading": "たいつ",
+      "romaji": "taitsu",
+      "english": "tights"
+    },
+    {
+      "anchor": "e_collar",
+      "word": "エリザベスカラー",
+      "reading": "えりざべすからー",
+      "romaji": "erizabesukaraa",
+      "english": "E-collar"
+    },
+    {
+      "anchor": "dumbbell",
+      "word": "ダンベル",
+      "reading": "だんべる",
+      "romaji": "danberu",
+      "english": "dumbbell"
+    },
+    {
+      "anchor": "cheese",
+      "word": "チーズ",
+      "reading": "ちーず",
+      "romaji": "chiizu",
+      "english": "cheese"
+    },
+    {
+      "anchor": "loincloth",
+      "word": "まわし",
+      "reading": "まわし",
+      "romaji": "mawashi",
+      "english": "loincloth"
+    },
+    {
+      "anchor": "electric_cable",
+      "word": "コード",
+      "reading": "こーど",
+      "romaji": "koodo",
+      "english": "electric cable"
+    },
+    {
+      "anchor": "lip_balm",
+      "word": "リップクリーム",
+      "reading": "りっぷくりーむ",
+      "romaji": "rippukuriimu",
+      "english": "lip balm"
+    },
+    {
+      "anchor": "boxer_shorts",
+      "word": "パンツ",
+      "reading": "ぱんつ",
+      "romaji": "pantsu",
+      "english": "boxer shorts"
+    },
+    {
+      "anchor": "sandwich",
+      "word": "サンドイッチ",
+      "reading": "さんどいっち",
+      "romaji": "sandoicchi",
+      "english": "sandwich"
+    },
+    {
+      "anchor": "scrum",
+      "word": "スクラム",
+      "reading": "すくらむ",
+      "romaji": "sukuramu",
+      "english": "scrum"
+    },
+    {
+      "anchor": "dress__formal",
+      "word": "ドレス",
+      "reading": "どれす",
+      "romaji": "doresu",
+      "english": "dress (formal)"
+    },
+    {
+      "anchor": "link",
+      "word": "リンク",
+      "reading": "りんく",
+      "romaji": "rinku",
+      "english": "link"
+    },
+    {
+      "anchor": "straw",
+      "word": "わら",
+      "reading": "わら",
+      "romaji": "wara",
+      "english": "straw"
+    },
+    {
+      "anchor": "boar",
+      "word": "イノシシ",
+      "reading": "いのしし",
+      "romaji": "inoshishi",
+      "english": "boar"
+    },
+    {
+      "anchor": "pepper",
+      "word": "こしょう",
+      "reading": "こしょう",
+      "romaji": "koshou",
+      "english": "pepper"
+    },
+    {
+      "anchor": "conversion",
+      "word": "コンバージョン",
+      "reading": "こんばーじょん",
+      "romaji": "konbaajon",
+      "english": "conversion"
+    },
+    {
+      "anchor": "additional_time",
+      "word": "アディショナルタイ",
+      "reading": "あでぃしょなるたい",
+      "romaji": "adeishonarutai",
+      "english": "additional time"
+    },
+    {
+      "anchor": "japanese_bush_warbler",
+      "word": "ウグイス",
+      "reading": "うぐいす",
+      "romaji": "uguisu",
+      "english": "Japanese bush warbler"
+    },
+    {
+      "anchor": "school_bus",
+      "word": "スクールバス",
+      "reading": "すくーるばす",
+      "romaji": "sukuurubasu",
+      "english": "school bus"
+    },
+    {
+      "anchor": "speed_camera",
+      "word": "スピードカメラ",
+      "reading": "すぴーどかめら",
+      "romaji": "supiidokamera",
+      "english": "speed camera"
+    },
+    {
+      "anchor": "it_s_raining_snowing",
+      "word": "ます",
+      "reading": "ます",
+      "romaji": "masu",
+      "english": "It’s raining/snowing."
+    },
+    {
+      "anchor": "to_check_in_online",
+      "word": "オンラインチェック",
+      "reading": "おんらいんちぇっく",
+      "romaji": "onrainchiekku",
+      "english": "to check in online"
+    },
+    {
+      "anchor": "foundation",
+      "word": "ファンデーション",
+      "reading": "ふぁんでーしょん",
+      "romaji": "fuandeeshon",
+      "english": "foundation"
+    },
+    {
+      "anchor": "team",
+      "word": "チーム",
+      "reading": "ちーむ",
+      "romaji": "chiimu",
+      "english": "team"
+    },
+    {
+      "anchor": "music",
+      "word": "ーミング",
+      "reading": "ーみんぐ",
+      "romaji": "mingu",
+      "english": "music"
+    },
+    {
+      "anchor": "menu",
+      "word": "メニュー",
+      "reading": "めにゅー",
+      "romaji": "menyuu",
+      "english": "menu"
+    },
+    {
+      "anchor": "referee",
+      "word": "レフェリー",
+      "reading": "れふぇりー",
+      "romaji": "refuerii",
+      "english": "referee"
+    },
+    {
+      "anchor": "wasp",
+      "word": "スズメバチ",
+      "reading": "すずめばち",
+      "romaji": "suzumebachi",
+      "english": "wasp"
+    },
+    {
+      "anchor": "meter",
+      "word": "メーター",
+      "reading": "めーたー",
+      "romaji": "meetaa",
+      "english": "meter"
+    },
+    {
+      "anchor": "ski_boots",
+      "word": "スキーブーツ",
+      "reading": "すきーぶーつ",
+      "romaji": "sukiibuutsu",
+      "english": "ski boots"
+    },
+    {
+      "anchor": "knockout",
+      "word": "ノックアウト",
+      "reading": "のっくあうと",
+      "romaji": "nokkuauto",
+      "english": "knockout"
+    },
+    {
+      "anchor": "lemon_sole",
+      "word": "レモンソール",
+      "reading": "れもんそーる",
+      "romaji": "remonsooru",
+      "english": "lemon sole"
+    },
+    {
+      "anchor": "shark",
+      "word": "サメ",
+      "reading": "さめ",
+      "romaji": "same",
+      "english": "shark"
+    },
+    {
+      "anchor": "good_night",
+      "word": "おやすみなさい",
+      "reading": "おやすみなさい",
+      "romaji": "oyasuminasai",
+      "english": "Good night."
+    },
+    {
+      "anchor": "gaming",
+      "word": "ゲーム",
+      "reading": "げーむ",
+      "romaji": "geemu",
+      "english": "gaming"
+    },
+    {
+      "anchor": "sunglasses",
+      "word": "サングラス",
+      "reading": "さんぐらす",
+      "romaji": "sangurasu",
+      "english": "sunglasses"
+    },
+    {
+      "anchor": "to_buzz",
+      "word": "ブンブンいう",
+      "reading": "ぶんぶんいう",
+      "romaji": "bunbuniu",
+      "english": "to buzz"
+    },
+    {
+      "anchor": "entrance_curtain",
+      "word": "のれん",
+      "reading": "のれん",
+      "romaji": "noren",
+      "english": "entrance curtain"
+    },
+    {
+      "anchor": "baby_shoes",
+      "word": "ベビーシューズ",
+      "reading": "べびーしゅーず",
+      "romaji": "bebiishuuzu",
+      "english": "baby shoes"
+    },
+    {
+      "anchor": "cage",
+      "word": "ケージ",
+      "reading": "けーじ",
+      "romaji": "keeji",
+      "english": "cage"
+    },
+    {
+      "anchor": "chewing_gum",
+      "word": "ガム",
+      "reading": "がむ",
+      "romaji": "gamu",
+      "english": "chewing gum"
+    },
+    {
+      "anchor": "watering_can",
+      "word": "じょうろ",
+      "reading": "じょうろ",
+      "romaji": "jouro",
+      "english": "watering can"
+    },
+    {
+      "anchor": "bracelet",
+      "word": "ブレスレット",
+      "reading": "ぶれすれっと",
+      "romaji": "buresuretto",
+      "english": "bracelet"
+    },
+    {
+      "anchor": "fianc__fianc_e",
+      "word": "フィアンセ",
+      "reading": "ふぃあんせ",
+      "romaji": "fuianse",
+      "english": "fiancé/fiancée"
+    },
+    {
+      "anchor": "tiles",
+      "word": "タイル",
+      "reading": "たいる",
+      "romaji": "tairu",
+      "english": "tiles"
+    },
+    {
+      "anchor": "crisps",
+      "word": "ポテトチップス",
+      "reading": "ぽてとちっぷす",
+      "romaji": "potetochippusu",
+      "english": "crisps"
+    },
+    {
+      "anchor": "happy",
+      "word": "うれしいです",
+      "reading": "うれしいです",
+      "romaji": "ureshiidesu",
+      "english": "happy"
+    },
+    {
+      "anchor": "motor_racing",
+      "word": "カーレース",
+      "reading": "かーれーす",
+      "romaji": "kaareesu",
+      "english": "motor racing"
+    },
+    {
+      "anchor": "loquat",
+      "word": "びわ",
+      "reading": "びわ",
+      "romaji": "biwa",
+      "english": "loquat"
+    },
+    {
+      "anchor": "capsule_hotel",
+      "word": "カプセルホテル",
+      "reading": "かぷせるほてる",
+      "romaji": "kapuseruhoteru",
+      "english": "capsule hotel"
+    },
+    {
+      "anchor": "cigarette",
+      "word": "タバコ",
+      "reading": "たばこ",
+      "romaji": "tabako",
+      "english": "cigarette"
+    },
+    {
+      "anchor": "washing_up_sponge",
+      "word": "スポンジ",
+      "reading": "すぽんじ",
+      "romaji": "suponji",
+      "english": "washing-up sponge"
+    },
+    {
+      "anchor": "bedside_table",
+      "word": "ル",
+      "reading": "る",
+      "romaji": "ru",
+      "english": "bedside table"
+    },
+    {
+      "anchor": "courgette",
+      "word": "ズッキーニ",
+      "reading": "ずっきーに",
+      "romaji": "zukkiini",
+      "english": "courgette"
+    },
+    {
+      "anchor": "hippopotamus",
+      "word": "カバ",
+      "reading": "かば",
+      "romaji": "kaba",
+      "english": "hippopotamus"
+    },
+    {
+      "anchor": "thank_you",
+      "word": "ます",
+      "reading": "ます",
+      "romaji": "masu",
+      "english": "Thank you."
+    },
+    {
+      "anchor": "yesterday",
+      "word": "おととい",
+      "reading": "おととい",
+      "romaji": "ototoi",
+      "english": "yesterday"
+    },
+    {
+      "anchor": "quail",
+      "word": "ウズラ",
+      "reading": "うずら",
+      "romaji": "uzura",
+      "english": "quail"
+    },
+    {
+      "anchor": "pyjamas",
+      "word": "パジャマ",
+      "reading": "ぱじゃま",
+      "romaji": "pajama",
+      "english": "pyjamas"
+    },
+    {
+      "anchor": "condom",
+      "word": "コンドーム",
+      "reading": "こんどーむ",
+      "romaji": "kondoomu",
+      "english": "condom"
+    },
+    {
+      "anchor": "lavender",
+      "word": "ラベンダー",
+      "reading": "らべんだー",
+      "romaji": "rabendaa",
+      "english": "lavender"
+    },
+    {
+      "anchor": "pine",
+      "word": "マツ",
+      "reading": "まつ",
+      "romaji": "matsu",
+      "english": "pine"
+    },
+    {
+      "anchor": "seatbelt",
+      "word": "シートベルト",
+      "reading": "しーとべると",
+      "romaji": "shiitoberuto",
+      "english": "seatbelt"
+    },
+    {
+      "anchor": "carrot",
+      "word": "ニンジン",
+      "reading": "にんじん",
+      "romaji": "ninjin",
+      "english": "carrot"
+    },
+    {
+      "anchor": "cards",
+      "word": "トランプ",
+      "reading": "とらんぷ",
+      "romaji": "toranpu",
+      "english": "cards"
+    },
+    {
+      "anchor": "iron",
+      "word": "アイロン",
+      "reading": "あいろん",
+      "romaji": "airon",
+      "english": "iron"
+    },
+    {
+      "anchor": "accessible_parking_space",
+      "word": "ース",
+      "reading": "ーす",
+      "romaji": "su",
+      "english": "accessible parking space"
+    },
+    {
+      "anchor": "mouthguard",
+      "word": "マウスピース",
+      "reading": "まうすぴーす",
+      "romaji": "mausupiisu",
+      "english": "mouthguard"
+    },
+    {
+      "anchor": "restaurant",
+      "word": "レストラン",
+      "reading": "れすとらん",
+      "romaji": "resutoran",
+      "english": "restaurant"
+    },
+    {
+      "anchor": "tomato",
+      "word": "トマト",
+      "reading": "とまと",
+      "romaji": "tomato",
+      "english": "tomato"
+    },
+    {
+      "anchor": "paintbrush",
+      "word": "ペンキブラシ",
+      "reading": "ぺんきぶらし",
+      "romaji": "penkiburashi",
+      "english": "paintbrush"
+    },
+    {
+      "anchor": "happi_festival_coat",
+      "word": "はっぴ",
+      "reading": "はっぴ",
+      "romaji": "happi",
+      "english": "happi festival coat"
+    },
+    {
+      "anchor": "monkfish",
+      "word": "アンコウ",
+      "reading": "あんこう",
+      "romaji": "ankou",
+      "english": "monkfish"
+    },
+    {
+      "anchor": "to_tackle",
+      "word": "タックルする",
+      "reading": "たっくるする",
+      "romaji": "takkurusuru",
+      "english": "to tackle"
+    },
+    {
+      "anchor": "player",
+      "word": "プレーヤー",
+      "reading": "ぷれーやー",
+      "romaji": "pureeyaa",
+      "english": "player"
+    },
+    {
+      "anchor": "egret",
+      "word": "シラサギ",
+      "reading": "しらさぎ",
+      "romaji": "shirasagi",
+      "english": "egret"
+    },
+    {
+      "anchor": "ski_jacket",
+      "word": "スキージャケット",
+      "reading": "すきーじゃけっと",
+      "romaji": "sukiijaketto",
+      "english": "ski jacket"
+    },
+    {
+      "anchor": "keyboard",
+      "word": "キーボード",
+      "reading": "きーぼーど",
+      "romaji": "kiiboodo",
+      "english": "keyboard"
+    },
+    {
+      "anchor": "half_time",
+      "word": "ハーフタイム",
+      "reading": "はーふたいむ",
+      "romaji": "haafutaimu",
+      "english": "half-time"
+    },
+    {
+      "anchor": "daughter_in_law",
+      "word": "ん",
+      "reading": "ん",
+      "romaji": "n",
+      "english": "daughter-in-law"
+    },
+    {
+      "anchor": "supermarket_and_convenience_store",
+      "word": "スーパーとコンビニ",
+      "reading": "すーぱーとこんびに",
+      "romaji": "suupaatokonbini",
+      "english": "supermarket and convenience store |"
+    },
+    {
+      "anchor": "sweetfish",
+      "word": "アユ",
+      "reading": "あゆ",
+      "romaji": "ayu",
+      "english": "sweetfish"
+    },
+    {
+      "anchor": "sim_card",
+      "word": "カード",
+      "reading": "かーど",
+      "romaji": "kaado",
+      "english": "SIM card"
+    },
+    {
+      "anchor": "double_bass",
+      "word": "ダブルベース",
+      "reading": "だぶるべーす",
+      "romaji": "daburubeesu",
+      "english": "double bass"
+    },
+    {
+      "anchor": "fly",
+      "word": "ハエ",
+      "reading": "はえ",
+      "romaji": "hae",
+      "english": "fly"
+    },
+    {
+      "anchor": "jar",
+      "word": "ジャー",
+      "reading": "じゃー",
+      "romaji": "jaa",
+      "english": "jar"
+    },
+    {
+      "anchor": "kettle",
+      "word": "やかん",
+      "reading": "やかん",
+      "romaji": "yakan",
+      "english": "kettle"
+    },
+    {
+      "anchor": "puncture",
+      "word": "パンク",
+      "reading": "ぱんく",
+      "romaji": "panku",
+      "english": "puncture"
+    },
+    {
+      "anchor": "haichea",
+      "word": "デパート",
+      "reading": "でぱーと",
+      "romaji": "depaato",
+      "english": "haichea"
+    },
+    {
+      "anchor": "smartphone",
+      "word": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "romaji": "sumaatofuon",
+      "english": "smartphone"
+    },
+    {
+      "anchor": "intercom",
+      "word": "インターホーン",
+      "reading": "いんたーほーん",
+      "romaji": "intaahoon",
+      "english": "intercom"
+    },
+    {
+      "anchor": "chocolate",
+      "word": "チョコレート",
+      "reading": "ちょこれーと",
+      "romaji": "chokoreeto",
+      "english": "chocolate"
+    },
+    {
+      "anchor": "taxi",
+      "word": "タクシー",
+      "reading": "たくしー",
+      "romaji": "takushii",
+      "english": "taxi"
+    },
+    {
+      "anchor": "basketball",
+      "word": "バスケットのボール",
+      "reading": "ばすけっとのぼーる",
+      "romaji": "basukettonobooru",
+      "english": "basketball"
+    },
+    {
+      "anchor": "hijiki_seaweed",
+      "word": "ひじき",
+      "reading": "ひじき",
+      "romaji": "hijiki",
+      "english": "hijiki seaweed"
+    },
+    {
+      "anchor": "gas",
+      "word": "ガス",
+      "reading": "がす",
+      "romaji": "gasu",
+      "english": "gas"
+    },
+    {
+      "anchor": "stye",
+      "word": "ものもらい",
+      "reading": "ものもらい",
+      "romaji": "monomorai",
+      "english": "stye"
+    },
+    {
+      "anchor": "penalty",
+      "word": "ペナルティー",
+      "reading": "ぺなるてぃー",
+      "romaji": "penaruteii",
+      "english": "penalty"
+    },
+    {
+      "anchor": "contact_lens_case",
+      "word": "コンタクトレンズケ",
+      "reading": "こんたくとれんずけ",
+      "romaji": "kontakutorenzuke",
+      "english": "contact lens case"
+    },
+    {
+      "anchor": "folder",
+      "word": "フォルダー",
+      "reading": "ふぉるだー",
+      "romaji": "fuorudaa",
+      "english": "folder"
+    },
+    {
+      "anchor": "toilet_roll",
+      "word": "トイレットペーパー",
+      "reading": "といれっとぺーぱー",
+      "romaji": "toirettopeepaa",
+      "english": "toilet roll"
+    },
+    {
+      "anchor": "seaweed_jelly",
+      "word": "ところてん",
+      "reading": "ところてん",
+      "romaji": "tokoroten",
+      "english": "seaweed jelly"
+    },
+    {
+      "anchor": "flu",
+      "word": "インフルエンザ",
+      "reading": "いんふるえんざ",
+      "romaji": "infuruenza",
+      "english": "flu"
+    },
+    {
+      "anchor": "epilepsy",
+      "word": "てんかん",
+      "reading": "てんかん",
+      "romaji": "tenkan",
+      "english": "epilepsy"
+    },
+    {
+      "anchor": "place_mat",
+      "word": "ランチョンマット",
+      "reading": "らんちょんまっと",
+      "romaji": "ranchonmatto",
+      "english": "place mat"
+    },
+    {
+      "anchor": "counters",
+      "word": "こま",
+      "reading": "こま",
+      "romaji": "koma",
+      "english": "counters"
+    },
+    {
+      "anchor": "to_play_tennis",
+      "word": "テニスをする",
+      "reading": "てにすをする",
+      "romaji": "tenisuosuru",
+      "english": "to play tennis"
+    },
+    {
+      "anchor": "rap",
+      "word": "ラップ",
+      "reading": "らっぷ",
+      "romaji": "rappu",
+      "english": "rap"
+    },
+    {
+      "anchor": "souvenir",
+      "word": "おみやげ",
+      "reading": "おみやげ",
+      "romaji": "omiyage",
+      "english": "souvenir"
+    },
+    {
+      "anchor": "offal",
+      "word": "モツ",
+      "reading": "もつ",
+      "romaji": "motsu",
+      "english": "offal"
+    },
+    {
+      "anchor": "headphones",
+      "word": "ヘッドホン",
+      "reading": "へっどほん",
+      "romaji": "heddohon",
+      "english": "headphones"
+    },
+    {
+      "anchor": "skirt",
+      "word": "スカート",
+      "reading": "すかーと",
+      "romaji": "sukaato",
+      "english": "skirt"
+    },
+    {
+      "anchor": "shio_to_kosh",
+      "word": "ファーストフード",
+      "reading": "ふぁーすとふーど",
+      "romaji": "fuaasutofuudo",
+      "english": "shio to koshō"
+    },
+    {
+      "anchor": "walking_boots",
+      "word": "トレッキングシュー",
+      "reading": "とれっきんぐしゅー",
+      "romaji": "torekkingushuu",
+      "english": "walking boots"
+    },
+    {
+      "anchor": "sketchpad",
+      "word": "スケッチブック",
+      "reading": "すけっちぶっく",
+      "romaji": "sukecchibukku",
+      "english": "sketchpad"
+    },
+    {
+      "anchor": "i_work_as_a_an",
+      "word": "ます",
+      "reading": "ます",
+      "romaji": "masu",
+      "english": "I work as a/an..."
+    },
+    {
+      "anchor": "good_afternoon",
+      "word": "こんにちは",
+      "reading": "こんにちは",
+      "romaji": "konnichiha",
+      "english": "Good afternoon."
+    },
+    {
+      "anchor": "pomegranate",
+      "word": "ザクロ",
+      "reading": "ざくろ",
+      "romaji": "zakuro",
+      "english": "pomegranate"
+    },
+    {
+      "anchor": "counter",
+      "word": "カウンター",
+      "reading": "かうんたー",
+      "romaji": "kauntaa",
+      "english": "counter"
+    },
+    {
+      "anchor": "blouse",
+      "word": "ブラウス",
+      "reading": "ぶらうす",
+      "romaji": "burausu",
+      "english": "blouse"
+    },
+    {
+      "anchor": "e_ticket",
+      "word": "チケット",
+      "reading": "ちけっと",
+      "romaji": "chiketto",
+      "english": "e-ticket"
+    },
+    {
+      "anchor": "squash_ball",
+      "word": "スカッシュボール",
+      "reading": "すかっしゅぼーる",
+      "romaji": "sukasshubooru",
+      "english": "squash ball"
+    },
+    {
+      "anchor": "potatoes",
+      "word": "ジャガイモ",
+      "reading": "じゃがいも",
+      "romaji": "jagaimo",
+      "english": "potatoes"
+    },
+    {
+      "anchor": "satchel",
+      "word": "ランドセル",
+      "reading": "らんどせる",
+      "romaji": "randoseru",
+      "english": "satchel"
+    },
+    {
+      "anchor": "to_pass_the_ball",
+      "word": "ボールをパスする",
+      "reading": "ぼーるをぱすする",
+      "romaji": "booruopasusuru",
+      "english": "to pass the ball"
+    },
+    {
+      "anchor": "bus_lane",
+      "word": "バスレーン",
+      "reading": "ばすれーん",
+      "romaji": "basureen",
+      "english": "bus lane"
+    },
+    {
+      "anchor": "eyeliner",
+      "word": "アイライナー",
+      "reading": "あいらいなー",
+      "romaji": "airainaa",
+      "english": "eyeliner"
+    },
+    {
+      "anchor": "spider",
+      "word": "クモ",
+      "reading": "くも",
+      "romaji": "kumo",
+      "english": "spider"
+    },
+    {
+      "anchor": "tape_measure",
+      "word": "メジャー",
+      "reading": "めじゃー",
+      "romaji": "mejaa",
+      "english": "tape measure"
+    },
+    {
+      "anchor": "touchscreen",
+      "word": "タッチスクリーン",
+      "reading": "たっちすくりーん",
+      "romaji": "tacchisukuriin",
+      "english": "touchscreen"
+    },
+    {
+      "anchor": "iced_coffee",
+      "word": "アイスコーヒー",
+      "reading": "あいすこーひー",
+      "romaji": "aisukoohii",
+      "english": "iced coffee"
+    },
+    {
+      "anchor": "fusebox",
+      "word": "ヒューズボックス",
+      "reading": "ひゅーずぼっくす",
+      "romaji": "hyuuzubokkusu",
+      "english": "fusebox"
+    },
+    {
+      "anchor": "croissant",
+      "word": "クロワッサン",
+      "reading": "くろわっさん",
+      "romaji": "kurowassan",
+      "english": "croissant"
+    },
+    {
+      "anchor": "toaster_oven",
+      "word": "オーブントースター",
+      "reading": "おーぶんとーすたー",
+      "romaji": "oobuntoosutaa",
+      "english": "toaster oven"
+    },
+    {
+      "anchor": "scuba_diving",
+      "word": "グ",
+      "reading": "ぐ",
+      "romaji": "gu",
+      "english": "scuba diving"
+    },
+    {
+      "anchor": "bedside_table",
+      "word": "ベッドサイドテーブ",
+      "reading": "べっどさいどてーぶ",
+      "romaji": "beddosaidoteebu",
+      "english": "bedside table"
+    },
+    {
+      "anchor": "to_brake",
+      "word": "ブレーキをかける",
+      "reading": "ぶれーきをかける",
+      "romaji": "bureekiokakeru",
+      "english": "to brake"
+    },
+    {
+      "anchor": "road_bike",
+      "word": "ロードバイク",
+      "reading": "ろーどばいく",
+      "romaji": "roodobaiku",
+      "english": "road bike"
+    },
+    {
+      "anchor": "hiking_trail",
+      "word": "ハイキングコース",
+      "reading": "はいきんぐこーす",
+      "romaji": "haikingukoosu",
+      "english": "hiking trail"
+    },
+    {
+      "anchor": "cruise_control",
+      "word": "クルーズコントロー",
+      "reading": "くるーずこんとろー",
+      "romaji": "kuruuzukontoroo",
+      "english": "cruise control"
+    },
+    {
+      "anchor": "serve",
+      "word": "サーブ",
+      "reading": "さーぶ",
+      "romaji": "saabu",
+      "english": "serve"
+    },
+    {
+      "anchor": "yoghurt",
+      "word": "ヨーグルト",
+      "reading": "よーぐると",
+      "romaji": "yooguruto",
+      "english": "yoghurt"
+    },
+    {
+      "anchor": "football_pitch",
+      "word": "サッカーフィールド",
+      "reading": "さっかーふぃーるど",
+      "romaji": "sakkaafuiirudo",
+      "english": "football pitch"
+    },
+    {
+      "anchor": "contact_lens_case",
+      "word": "ース",
+      "reading": "ーす",
+      "romaji": "su",
+      "english": "contact lens case"
+    },
+    {
+      "anchor": "soon",
+      "word": "もうすぐ",
+      "reading": "もうすぐ",
+      "romaji": "mousugu",
+      "english": "soon"
+    },
+    {
+      "anchor": "not_bad__thanks",
+      "word": "あです",
+      "reading": "あです",
+      "romaji": "adesu",
+      "english": "Not bad, thanks."
+    },
+    {
+      "anchor": "baby_food",
+      "word": "ベビーフード",
+      "reading": "べびーふーど",
+      "romaji": "bebiifuudo",
+      "english": "baby food"
+    },
+    {
+      "anchor": "gears",
+      "word": "ギア",
+      "reading": "ぎあ",
+      "romaji": "gia",
+      "english": "gears"
+    },
+    {
+      "anchor": "earrings",
+      "word": "イヤリング",
+      "reading": "いやりんぐ",
+      "romaji": "iyaringu",
+      "english": "earrings"
+    },
+    {
+      "anchor": "i_have_a_partner",
+      "word": "す",
+      "reading": "す",
+      "romaji": "su",
+      "english": "I have a partner."
+    },
+    {
+      "anchor": "tent",
+      "word": "テント",
+      "reading": "てんと",
+      "romaji": "tento",
+      "english": "tent"
+    },
+    {
+      "anchor": "cuckoo",
+      "word": "カッコー",
+      "reading": "かっこー",
+      "romaji": "kakkoo",
+      "english": "cuckoo"
+    },
+    {
+      "anchor": "seal",
+      "word": "アザラシ",
+      "reading": "あざらし",
+      "romaji": "azarashi",
+      "english": "seal"
+    },
+    {
+      "anchor": "i_work_in_a_bank",
+      "word": "す",
+      "reading": "す",
+      "romaji": "su",
+      "english": "I work in a bank."
+    },
+    {
+      "anchor": "curry_with_rice",
+      "word": "カレーライス",
+      "reading": "かれーらいす",
+      "romaji": "kareeraisu",
+      "english": "curry with rice"
+    },
+    {
+      "anchor": "tulip",
+      "word": "チューリップ",
+      "reading": "ちゅーりっぷ",
+      "romaji": "chuurippu",
+      "english": "tulip"
+    },
+    {
+      "anchor": "weightlifting_bench",
+      "word": "ベンチプレス",
+      "reading": "べんちぷれす",
+      "romaji": "benchipuresu",
+      "english": "weightlifting bench"
+    },
+    {
+      "anchor": "fault",
+      "word": "フォールト",
+      "reading": "ふぉーると",
+      "romaji": "fuooruto",
+      "english": "fault"
+    },
+    {
+      "anchor": "earthworm",
+      "word": "ミミズ",
+      "reading": "みみず",
+      "romaji": "mimizu",
+      "english": "earthworm"
+    },
+    {
+      "anchor": "spring_onion",
+      "word": "ネギ",
+      "reading": "ねぎ",
+      "romaji": "negi",
+      "english": "spring onion"
+    },
+    {
+      "anchor": "to_mark",
+      "word": "をマークする",
+      "reading": "をまーくする",
+      "romaji": "omaakusuru",
+      "english": "to mark"
+    },
+    {
+      "anchor": "toilet",
+      "word": "トイレ",
+      "reading": "といれ",
+      "romaji": "toire",
+      "english": "toilet"
+    },
+    {
+      "anchor": "centre_circle",
+      "word": "センターサークル",
+      "reading": "せんたーさーくる",
+      "romaji": "sentaasaakuru",
+      "english": "centre circle"
+    },
+    {
+      "anchor": "orchestra",
+      "word": "オーケストラ",
+      "reading": "おーけすとら",
+      "romaji": "ookesutora",
+      "english": "orchestra"
+    },
+    {
+      "anchor": "tuba",
+      "word": "チューバ",
+      "reading": "ちゅーば",
+      "romaji": "chuuba",
+      "english": "tuba"
+    },
+    {
+      "anchor": "flea_market",
+      "word": "フリーマーケット",
+      "reading": "ふりーまーけっと",
+      "romaji": "furiimaaketto",
+      "english": "flea market"
+    },
+    {
+      "anchor": "coat_hanger",
+      "word": "ハンガー",
+      "reading": "はんがー",
+      "romaji": "hangaa",
+      "english": "coat hanger"
+    },
+    {
+      "anchor": "colony",
+      "word": "コロニー",
+      "reading": "ころにー",
+      "romaji": "koronii",
+      "english": "colony"
+    },
+    {
+      "anchor": "spoon",
+      "word": "スプーン",
+      "reading": "すぷーん",
+      "romaji": "supuun",
+      "english": "spoon"
+    },
+    {
+      "anchor": "deck",
+      "word": "デッキ",
+      "reading": "でっき",
+      "romaji": "dekki",
+      "english": "deck"
+    },
+    {
+      "anchor": "to_row",
+      "word": "ボートをこぐ",
+      "reading": "ぼーとをこぐ",
+      "romaji": "bootookogu",
+      "english": "to row"
+    },
+    {
+      "anchor": "receipt",
+      "word": "レシート",
+      "reading": "れしーと",
+      "romaji": "reshiito",
+      "english": "receipt"
+    },
+    {
+      "anchor": "salamander",
+      "word": "サンショウウオ",
+      "reading": "さんしょううお",
+      "romaji": "sanshouuo",
+      "english": "salamander"
+    },
+    {
+      "anchor": "hamster",
+      "word": "ハムスター",
+      "reading": "はむすたー",
+      "romaji": "hamusutaa",
+      "english": "hamster"
+    },
+    {
+      "anchor": "lemon",
+      "word": "レモン",
+      "reading": "れもん",
+      "romaji": "remon",
+      "english": "lemon"
+    },
+    {
+      "anchor": "wake_up_call",
+      "word": "モーニングコール",
+      "reading": "もーにんぐこーる",
+      "romaji": "mooningukooru",
+      "english": "wake-up call"
+    },
+    {
+      "anchor": "greetings_card",
+      "word": "カード",
+      "reading": "かーど",
+      "romaji": "kaado",
+      "english": "greetings card"
+    },
+    {
+      "anchor": "business_class",
+      "word": "ビジネスクラス",
+      "reading": "びじねすくらす",
+      "romaji": "bijinesukurasu",
+      "english": "business class"
+    },
+    {
+      "anchor": "reflector",
+      "word": "リフレクター",
+      "reading": "りふれくたー",
+      "romaji": "rifurekutaa",
+      "english": "reflector"
+    },
+    {
+      "anchor": "ski_goggles",
+      "word": "スキーゴーグル",
+      "reading": "すきーごーぐる",
+      "romaji": "sukiigooguru",
+      "english": "ski goggles"
+    },
+    {
+      "anchor": "backhand",
+      "word": "バックハンド",
+      "reading": "ばっくはんど",
+      "romaji": "bakkuhando",
+      "english": "backhand"
+    },
+    {
+      "anchor": "contact_lenses",
+      "word": "コンタクトレンズ",
+      "reading": "こんたくとれんず",
+      "romaji": "kontakutorenzu",
+      "english": "contact lenses"
+    },
+    {
+      "anchor": "scales",
+      "word": "はかり",
+      "reading": "はかり",
+      "romaji": "hakari",
+      "english": "scales"
+    },
+    {
+      "anchor": "mushrooms",
+      "word": "マッシュルーム",
+      "reading": "まっしゅるーむ",
+      "romaji": "masshuruumu",
+      "english": "mushrooms"
+    },
+    {
+      "anchor": "acoustic_guitar",
+      "word": "アコースティックギ",
+      "reading": "あこーすてぃっくぎ",
+      "romaji": "akoosuteikkugi",
+      "english": "acoustic guitar"
+    },
+    {
+      "anchor": "wasabi",
+      "word": "わさび",
+      "reading": "わさび",
+      "romaji": "wasabi",
+      "english": "wasabi"
+    },
+    {
+      "anchor": "hail",
+      "word": "あられ",
+      "reading": "あられ",
+      "romaji": "arare",
+      "english": "hail"
+    },
+    {
+      "anchor": "japanese_mushrooms",
+      "word": "キノコ",
+      "reading": "きのこ",
+      "romaji": "kinoko",
+      "english": "Japanese mushrooms"
+    },
+    {
+      "anchor": "additional_time",
+      "word": "ム",
+      "reading": "む",
+      "romaji": "mu",
+      "english": "additional time"
+    },
+    {
+      "anchor": "good_morning",
+      "word": "おはようございま",
+      "reading": "おはようございま",
+      "romaji": "ohayougozaima",
+      "english": "Good morning."
+    },
+    {
+      "anchor": "cream",
+      "word": "クリーム",
+      "reading": "くりーむ",
+      "romaji": "kuriimu",
+      "english": "cream"
+    },
+    {
+      "anchor": "throat",
+      "word": "のど",
+      "reading": "のど",
+      "romaji": "nodo",
+      "english": "throat"
+    },
+    {
+      "anchor": "jack",
+      "word": "ジャッキ",
+      "reading": "じゃっき",
+      "romaji": "jakki",
+      "english": "jack"
+    },
+    {
+      "anchor": "hole",
+      "word": "ホール",
+      "reading": "ほーる",
+      "romaji": "hooru",
+      "english": "hole"
+    },
+    {
+      "anchor": "cabbage",
+      "word": "キャベツ",
+      "reading": "きゃべつ",
+      "romaji": "kyabetsu",
+      "english": "cabbage"
+    }
+  ]
+}
